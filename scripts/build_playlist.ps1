@@ -110,6 +110,12 @@ foreach ($key in $map.Keys) {
 }
 Write-Progress -Activity '重测直播源' -Completed
 
+# 安全阀：可用频道太少时直接退出，不覆盖已有列表
+if ($alive.Count -lt 20) {
+  Write-Host "🛑 仅 $($alive.Count) 个频道可用，低于 20 个的安全下限，本次不写入文件"
+  exit 1
+}
+
 $outDir = Join-Path $Root 'live'
 New-Item -ItemType Directory -Force -Path $outDir | Out-Null
 
