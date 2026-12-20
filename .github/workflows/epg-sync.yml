@@ -1,0 +1,40 @@
+name: epg-sync
+
+on:
+  # 定时：UTC 21:00 = 北京时间 05:00。GitHub 定时为 UTC，且可能延迟几分钟到几十分钟。
+  schedule:
+    - cron: '0 21 * * *'
+  # 允许在 Actions 页面手动点 “Run workflow” 立即跑一次。
+  workflow_dispatch:
+
+# 允许 Actions 把更新后的节目单提交回本仓库。
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Update EPG from upstreams
+        run: bash scripts/update-epg.sh
+
+      - name: Commit EPG to this GitHub repo
+        run: |
+          git config user.name  "epg-bot"
+          git config user.email "epg-bot@users.noreply.github.com"
+          git add epg/
+          if git diff --cached --quiet; then
+            echo "No EPG change, skip commit."
+          else
+            git commit -m "chore: update EPG $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
+
+      - name: Mirror to Gitee (optional, non-blocking)
+        env:
+          GITEE_USER: the-cold-wind-howls
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: bash scripts/sync-to-gitee.sh || echo "::warning::Gitee mirror skipped; GitHub EPG still available."

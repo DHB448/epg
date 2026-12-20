@@ -1,0 +1,18 @@
+{
+  "updated_at": "2026-12-20 15:11:53 CST",
+  "files": [
+    {
+      "name": "epg_cn.xml.gz",
+      "channels": 699,
+      "size_bytes": 441754,
+      "source": "https://epg.pw/xmltv/epg_CN.xml.gz"
+    }
+,
+    {
+      "name": "epg_51zmt.xml.gz",
+      "channels": 100,
+      "size_bytes": 90189,
+      "source": "http://epg.51zmt.top:8000/e.xml.gz"
+    }
+  ]
+}
