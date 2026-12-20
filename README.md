@@ -62,6 +62,8 @@ https://raw.githubusercontent.com/DHB448/epg/main/live/cctv_satellite.m3u
 
 判定标准：HTTP 200/206 且 m3u8 内含 `#EXTINF`（真实媒体列表）；FLV 看下载字节数。每个频道最多保留 2 条地址。
 
+安全阀：可用频道少于 20 个时脚本直接退出、不写文件，避免网络异常或 CDN 抖动把已有列表覆盖成残缺版本。
+
 ## 四、EPG
 
 - `epg/epg_51zmt.xml.gz`、`epg/epg_cn.xml.gz`、`epg/index.json`
