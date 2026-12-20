@@ -131,6 +131,11 @@ def main():
             else:
                 print(f"  ✗ {k}: {note}")
 
+    # 安全阀：可用频道太少（比如机房出口被墙）时直接失败，不覆盖已有列表
+    if len(alive) < 20:
+        print(f"🛑 仅 {len(alive)} 个频道可用，低于 20 个的安全下限，本次不写入文件")
+        sys.exit(1)
+
     os.makedirs(args.out, exist_ok=True)
     m3u = ['#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"']
     txt = ["央视频道,#genre#"]
