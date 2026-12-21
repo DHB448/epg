@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 16:01:30 CST",
+  "updated_at": "2026-12-21 08:05:08 CST",
   "files": [
     {
       "name": "epg_cn.xml.gz",
@@ -10,8 +10,8 @@
 ,
     {
       "name": "epg_51zmt.xml.gz",
-      "channels": 100,
-      "size_bytes": 90189,
+      "channels": 76,
+      "size_bytes": 78129,
       "source": "http://epg.51zmt.top:8000/e.xml.gz"
     }
   ]
