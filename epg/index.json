@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-21 20:40:00 CST",
+  "updated_at": "2026-12-21 21:03:55 CST",
   "files": [
-    { "name": "epg_cn.xml", "channels": 79, "size_bytes": 4757000, "source": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml" },
-    { "name": "epg_cn.xml.gz", "channels": 79, "size_bytes": 305000, "source": "https://raw.githubusercontent.com/fanmingming/live/main/e.xml" },
-    { "name": "epg_51zmt.xml.gz", "channels": 76, "size_bytes": 90189, "source": "http://epg.51zmt.top:8000/e.xml.gz" }
+    { "name": "epg_cn.xml", "channels": 79, "size_bytes": 4776703 },
+    { "name": "epg_cn.xml.gz", "channels": 79, "size_bytes": 311608 },
+    { "name": "epg_51zmt.xml.gz", "channels": 76, "size_bytes": 78129 }
   ]
 }
