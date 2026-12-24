@@ -1,13 +1,17 @@
 name: epg-sync
 
 on:
-  # 定时：UTC 21:00 = 北京时间 05:00。GitHub 定时为 UTC，且可能延迟几分钟到几十分钟。
+  # 定时：UTC 21:00 / 09:00 = 北京时间 05:00 / 17:00。GitHub 定时为 UTC，且可能延迟几分钟到几十分钟。
   schedule:
-    - cron: '0 21 * * *'
+    - cron: '0 21,9 * * *'
   # 允许在 Actions 页面手动点 “Run workflow” 立即跑一次。
   workflow_dispatch:
 
 # 允许 Actions 把更新后的节目单提交回本仓库。
+concurrency:
+  group: epg-sync
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
