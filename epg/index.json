@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:30:00 CST",
+  "updated_at": "2026-12-24 22:45:00 CST",
   "files": [
     {
       "name": "epg_cn.xml",
@@ -17,6 +17,18 @@
       "name": "epg_51zmt.xml.gz",
       "channels": 100,
       "size_bytes": 100441
+    },
+    {
+      "name": "epg_lite.xml",
+      "channels": 98,
+      "size_bytes": 870898,
+      "note": "瘦身版：去掉简介，只留今起2天；解析不了大文件时用这个"
+    },
+    {
+      "name": "epg_lite.xml.gz",
+      "channels": 98,
+      "size_bytes": 72940,
+      "note": "瘦身版压缩"
     }
   ]
 }
