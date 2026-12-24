@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="epg-self-test">
+<channel id="CCTV1">
+		<display-name lang="zh">CCTV1</display-name>
+	</channel>
+<programme channel="CCTV1" start="20261218004200 +0800" stop="20261218011200 +0800">
+		<title lang="zh">今日说法-2026-231</title>
+	</programme>
+<programme channel="CCTV1" start="20261218011200 +0800" stop="20261218011600 +0800">
+		<title lang="zh">非遗里的中国-MV</title>
+	</programme>
+<programme channel="CCTV1" start="20261218011600 +0800" stop="20261218014700 +0800">
+		<title lang="zh">晚间新闻</title>
+	</programme>
+<programme channel="CCTV1" start="20261218014700 +0800" stop="20261218022900 +0800">
+		<title lang="zh">生活早参考-特别节目(生活圈)2026-346</title>
+	</programme>
+<programme channel="CCTV1" start="20261218022900 +0800" stop="20261218024700 +0800">
+		<title lang="zh">中华古树-北京九搂十八杈(4K)</title>
+	</programme>
+<programme channel="CCTV1" start="20261218024700 +0800" stop="20261218042000 +0800">
+		<title lang="zh">非遗里的中国(第五季)-山东济宁篇</title>
+	</programme>
+<programme channel="CCTV1" start="20261218042000 +0800" stop="20261218042200 +0800">
+		<title lang="zh">泱泱中华-历史文化街区1</title>
+	</programme>
+<programme channel="CCTV1" start="20261218042200 +0800" stop="20261218045200 +0800">
+		<title lang="zh">今日说法-2026-231</title>
+	</programme>
+<programme channel="CCTV1" start="20261218045200 +0800" stop="20261218052700 +0800">
+		<title lang="zh">新闻联播</title>
+	</programme>
+<programme channel="CCTV1" start="20261218052700 +0800" stop="20261218060000 +0800">
+		<title lang="zh">自然中国-地矿宝藏-秘林探锂</title>
+	</programme>
+<programme channel="CCTV1" start="20261218060000 +0800" stop="20261218083600 +0800">
+		<title lang="zh">朝闻天下</title>
+	</programme>
+<programme channel="CCTV1" start="20261218083600 +0800" stop="20261218092200 +0800">
+		<title lang="zh">生活早参考-特别节目(生活圈)2026-347</title>
+	</programme>
+<channel id="湖南卫视4K">
+    <display-name lang="zh">湖南卫视4K</display-name>
+    <display-name lang="zh">湖南卫视4k</display-name>
+  </channel>
+<programme channel="湖南卫视4K" start="20261218013000 +0800" stop="20261218040000 +0800">
+		<title lang="zh">新闻大求真</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218040000 +0800" stop="20261218060000 +0800">
+		<title lang="zh">中国官箴</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218060000 +0800" stop="20261218063000 +0800">
+		<title lang="zh">新闻大求真</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218063000 +0800" stop="20261218065500 +0800">
+		<title lang="zh">马王堆·岁月不朽</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218065500 +0800" stop="20261218070000 +0800">
+		<title lang="zh">国宝时刻2</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218070000 +0800" stop="20261218070100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218070100 +0800" stop="20261218073000 +0800">
+		<title lang="zh">湖南新闻联播</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218073000 +0800" stop="20261218080000 +0800">
+		<title lang="zh">家和万事兴之花好月圆(17)</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218080000 +0800" stop="20261218080800 +0800">
+		<title lang="zh">啦咘啦哆警长大战羚羚羊2(13)</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218080800 +0800" stop="20261218081600 +0800">
+		<title lang="zh">啦咘啦哆警长大战羚羚羊2(14)</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218081600 +0800" stop="20261218082400 +0800">
+		<title lang="zh">啦咘啦哆警长大战羚羚羊2(15)</title>
+	</programme>
+<programme channel="湖南卫视4K" start="20261218082400 +0800" stop="20261218083200 +0800">
+		<title lang="zh">啦咘啦哆警长大战羚羚羊2(16)</title>
+	</programme>
+<channel id="CCTV4K">
+    <display-name lang="zh">CCTV4K</display-name>
+    <display-name lang="zh">CCTV-4K</display-name>
+    <display-name lang="zh">CCTV4k</display-name>
+    <display-name lang="zh">CCTV4K超高清</display-name>
+  </channel>
+<programme channel="CCTV4K" start="20261218000000 +0800" stop="20261218060000 +0800">
+		<title lang="zh">再见</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218060000 +0800" stop="20261218060100 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218060100 +0800" stop="20261218062900 +0800">
+		<title lang="zh">记住乡愁(54)</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218062900 +0800" stop="20261218063900 +0800">
+		<title lang="zh">中华古树:峨眉山楠木古树群</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218063900 +0800" stop="20261218070900 +0800">
+		<title lang="zh">文脉春秋(22)</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218070900 +0800" stop="20261218072000 +0800">
+		<title lang="zh">美丽中国:自然</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218072000 +0800" stop="20261218080200 +0800">
+		<title lang="zh">远方的家</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218080200 +0800" stop="20261218085100 +0800">
+		<title lang="zh">跟着唐诗去旅行2(6)</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218085100 +0800" stop="20261218085800 +0800">
+		<title lang="zh">5亿年，岩石里的生命奇迹1(9)</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218085800 +0800" stop="20261218094400 +0800">
+		<title lang="zh">好好的时光(7)</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218094400 +0800" stop="20261218103100 +0800">
+		<title lang="zh">好好的时光(8)</title>
+	</programme>
+<programme channel="CCTV4K" start="20261218103100 +0800" stop="20261218111100 +0800">
+		<title lang="zh">探索·发现</title>
+	</programme>
+<channel id="湖北综合">
+    <display-name lang="zh">湖北综合</display-name>
+  </channel>
+<programme start="20261224001500 +0800" stop="20261224005500 +0800" channel="湖北综合">
+    <title lang="zh">帮女郎在行动精编版</title>
+  </programme>
+<programme start="20261224005500 +0800" stop="20261224013500 +0800" channel="湖北综合">
+    <title lang="zh">深夜剧场:追风者22</title>
+  </programme>
+<programme start="20261224013500 +0800" stop="20261224022000 +0800" channel="湖北综合">
+    <title lang="zh">深夜剧场:追风者23</title>
+  </programme>
+<programme start="20261224022000 +0800" stop="20261224030000 +0800" channel="湖北综合">
+    <title lang="zh">深夜剧场:追风者24</title>
+  </programme>
+<programme start="20261224030000 +0800" stop="20261224034500 +0800" channel="湖北综合">
+    <title lang="zh">深夜剧场:追风者25</title>
+  </programme>
+<programme start="20261224034500 +0800" stop="20261224043000 +0800" channel="湖北综合">
+    <title lang="zh">深夜剧场:追风者26</title>
+  </programme>
+<programme start="20261224043000 +0800" stop="20261224051500 +0800" channel="湖北综合">
+    <title lang="zh">深夜剧场:追风者27</title>
+  </programme>
+<programme start="20261224051500 +0800" stop="20261224053500 +0800" channel="湖北综合">
+    <title lang="zh">重播:饮食养生汇</title>
+  </programme>
+<programme start="20261224053500 +0800" stop="20261224061500 +0800" channel="湖北综合">
+    <title lang="zh">重播:悦享银龄</title>
+  </programme>
+<programme start="20261224061500 +0800" stop="20261224062500 +0800" channel="湖北综合">
+    <title lang="zh">重播:直通湖北</title>
+  </programme>
+<programme start="20261224062500 +0800" stop="20261224070100 +0800" channel="湖北综合">
+    <title lang="zh">重播:长江新闻</title>
+  </programme>
+<programme start="20261224070100 +0800" stop="20261224072500 +0800" channel="湖北综合">
+    <title lang="zh">帮女郎在行动早间版</title>
+  </programme>
+</tv>
