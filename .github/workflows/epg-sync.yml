@@ -37,6 +37,12 @@ jobs:
           gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
           echo "湖北地面频道自检：$(grep -c 'channel id=\"湖北综合\"' epg/epg_cn.xml || true) 条节目"
 
+      # 部分播放器解析不了 5MB 全量文件，额外产出一份去掉简介、只留两天的瘦身版。
+      - name: Make lite EPG
+        run: |
+          python3 scripts/make-lite.py epg/epg_cn.xml epg/epg_lite.xml || echo "::warning::瘦身版生成失败"
+          gzip -9 -c epg/epg_lite.xml > epg/epg_lite.xml.gz || true
+
       - name: Commit EPG to this GitHub repo
         run: |
           git config user.name  "epg-bot"
