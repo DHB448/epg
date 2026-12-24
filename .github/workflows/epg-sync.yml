@@ -29,6 +29,14 @@ jobs:
           gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
           echo "4K 频道自检：$(grep -c 'channel id=\"湖南卫视4K\"' epg/epg_cn.xml || true) 条节目"
 
+      # 上游 e.xml 没有湖北综合、湖北经视、武汉新闻综合这类地面频道，
+      # 这里按台逐个向老张 EPG 取当天+次日；取不到的台保留原状，不影响其他步骤。
+      - name: Add Hubei local channels
+        run: |
+          python3 scripts/add-local-epg.py epg/epg_cn.xml epg/epg_cn.xml || echo "::warning::地面频道步骤失败，保留现状"
+          gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
+          echo "湖北地面频道自检：$(grep -c 'channel id=\"湖北综合\"' epg/epg_cn.xml || true) 条节目"
+
       - name: Commit EPG to this GitHub repo
         run: |
           git config user.name  "epg-bot"
