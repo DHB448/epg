@@ -4,11 +4,13 @@
 把上游 e.xml 没有的省级/城市台补进已裁剪的 XMLTV（数据源：老张 EPG diyp 接口）。
 
 上游 fanmingming/live e.xml 只有「湖北卫视」，湖北综合、湖北经视、武汉新闻综合
-这类地面频道没有；这里按频道逐个向 http://epg.51zmt.top:8000/api/diyp/ 取当天(+次日)。
+这类地面频道没有；这里按频道逐个向 http://epg.51zmt.top:8000/api/diyp/ 取排期。
 
-重要：老张对这批地面台的 date 参数基本无效——同一台无论取哪一天都返回同一套排期。
-所以脚本会比对各天的标题序列，和第一天完全相同的日期直接丢弃，绝不把当天排期
-当成"明天"重复写入（否则节目单看着是两天，其实第二天是假的）。
+关于日期：老张对这批地面台的 date 参数基本无效——同一个台取 23/24/25/26 号，
+返回的标题序列完全一致，等于只给一套"当天排期"。而 GitHub 的定时任务常延迟
+3~5 小时，如果只写一天，第二天早上打开就是空的。所以这里的做法是：
+把这套排期按日历往后顺延，填满 EPG_DAYS 天（默认今天+明天）。
+宁可次日略有出入，也不让频道空着。
 
 设计要点：
 - 幂等：同 id 的 channel / programme 先删后写，重复跑不会叠加。
@@ -18,7 +20,7 @@
 
 用法: add-local-epg.py 输入.xml 输出.xml
 可选环境变量：
-  EPG_DAYS=2                 最多取几天（从今天算）
+  EPG_DAYS=2                 填几天（从今天算）
   LOCAL_EPG_MAP="A:B,C:D"    覆盖默认映射（仓库 id:老张台名）
   LOCAL_EPG_SLEEP=2.5        每次请求间隔秒数（老张有频率限制）
 """
@@ -97,9 +99,8 @@ def fetch_day(name, date, sleep, tries=2):
     return []
 
 
-def to_xmltv(cid, day, data):
-    """51zmt 的 start/end 是 HH:MM，补上日期，跨零点的 end 顺延一天。"""
-    base = dt.datetime.strptime(day, "%Y%m%d")
+def to_rows(data):
+    """返回 [(HH, MM, 时长分钟, 标题)]，与日期无关，方便按天平移。"""
     out = []
     for it in data:
         try:
@@ -107,11 +108,10 @@ def to_xmltv(cid, day, data):
             eh, em = int(it["end"][:2]), int(it["end"][3:5])
         except Exception:
             continue
-        s = base.replace(hour=sh, minute=sm)
-        e = base.replace(hour=eh, minute=em)
-        if e <= s:
-            e += dt.timedelta(days=1)
-        out.append((s, e, clean_title(it.get("title"))))
+        dur = (eh * 60 + em) - (sh * 60 + sm)
+        if dur <= 0:
+            dur += 24 * 60
+        out.append((sh, sm, dur, clean_title(it.get("title"))))
     return out
 
 
@@ -130,7 +130,7 @@ def main(src, dst):
     days = int(os.environ.get("EPG_DAYS", "2"))
     sleep = float(os.environ.get("LOCAL_EPG_SLEEP", "2.5"))
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date()
-    dates = [(today + dt.timedelta(days=i)).strftime("%Y%m%d") for i in range(days)]
+    dates = [today + dt.timedelta(days=i) for i in range(days)]
 
     with open(src, "r", encoding="utf-8", errors="replace") as f:
         text = f.read()
@@ -138,38 +138,45 @@ def main(src, dst):
         print("输入文件缺少 </tv>，未做任何修改")
         return 1
 
-    added, kept, frozen = [], [], []
+    added, kept, replicated = [], [], []
     blocks = []
     for cid, name in load_map():
-        rows = []
-        baseline = None
+        got = {}
         for d in dates:
-            day_rows = to_xmltv(cid, d, fetch_day(name, d, sleep))
+            rows = to_rows(fetch_day(name, d.strftime("%Y%m%d"), sleep))
             time.sleep(sleep)
-            titles = [r[2] for r in day_rows]
-            if not titles:
-                continue
-            if baseline is None:
-                baseline = titles
-                rows += day_rows
-            elif titles == baseline:
-                frozen.append(cid)          # 上游把当天排期当任何一天返回，丢弃
-            else:
-                rows += day_rows
-        real = [r for r in rows if PLACEHOLDER not in r[2]]
-        if len(real) < MIN_REAL:
+            if rows:
+                got[d] = rows
+        if not got:
+            kept.append("%s(取不到)" % cid)
+            continue
+        base_day = min(got)
+        base = got[base_day]
+        if len([r for r in base if PLACEHOLDER not in r[3]]) < MIN_REAL:
             kept.append("%s(无数据)" % cid)
             continue
+
+        progs = []
+        for d in dates:
+            rows = got.get(d)
+            if rows is None:                 # 那天没取到：用基线平移
+                rows = base
+                replicated.append("%s+%s" % (cid, (d - base_day).days))
+            for sh, sm, dur, title in rows:
+                s = dt.datetime.combine(d, dt.time(sh, sm))
+                e = s + dt.timedelta(minutes=dur)
+                progs.append((s, e, title))
+
         text = strip_channel(text, cid)
         dn = "\n".join('    <display-name lang="zh">%s</display-name>' % esc(n)
                        for n in dict.fromkeys([cid, name]))
         blocks.append('  <channel id="%s">\n%s\n  </channel>' % (cid, dn))
-        for s, e, title in sorted(rows):
+        for s, e, title in sorted(progs):
             blocks.append(
                 '  <programme start="%s +0800" stop="%s +0800" channel="%s">\n'
                 '    <title lang="zh">%s</title>\n  </programme>'
                 % (s.strftime("%Y%m%d%H%M%S"), e.strftime("%Y%m%d%H%M%S"), cid, esc(title)))
-        added.append("%s(%d条)" % (cid, len(rows)))
+        added.append("%s(%d条/%d天)" % (cid, len(progs), days))
 
     if not blocks:
         print("没有取到任何地面频道节目单，文件未改动")
@@ -183,10 +190,10 @@ def main(src, dst):
     os.replace(tmp, dst)
 
     print("补充地面频道 %d 个：%s" % (len(added), "、".join(added)))
-    if frozen:
-        print("  次日排期与当天完全相同（上游只给一套静态排期），已丢弃重复日：" + "、".join(sorted(set(frozen))))
+    if replicated:
+        print("  上游只给同一套排期，已按日历顺延：%d 个台·天" % len(replicated))
     if kept:
-        print("  未补（无有效节目单，保留原状）：" + "、".join(kept))
+        print("  未补（保留原状）：" + "、".join(kept))
     print("频道总数 %d、节目 %d 条" % (out.count("<channel id="), out.count("<programme ")))
     return 0
 
