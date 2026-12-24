@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-24 09:04:13 CST",
+  "updated_at": "2026-12-24 22:40:00 CST",
   "files": [
-    { "name": "epg_cn.xml", "channels": 79, "size_bytes": 4343544 },
-    { "name": "epg_cn.xml.gz", "channels": 79, "size_bytes": 287305 },
-    { "name": "epg_51zmt.xml.gz", "channels": 100, "size_bytes": 100441 }
+    {
+      "name": "epg_cn.xml",
+      "channels": 89,
+      "size_bytes": 5162749,
+      "note": "含 4K 频道（卫视4K 复制同播高清台节目）"
+    },
+    {
+      "name": "epg_cn.xml.gz",
+      "channels": 89,
+      "size_bytes": 336744,
+      "note": "含 4K 频道（卫视4K 复制同播高清台节目）"
+    },
+    {
+      "name": "epg_51zmt.xml.gz",
+      "channels": 100,
+      "size_bytes": 100441
+    }
   ]
 }
