@@ -66,6 +66,19 @@ Gitee（国内直连，推荐）：
 - 老张接口有频率限制，脚本默认每次请求间隔 2.5 秒，并在空返回时退避重试；整轮约 1 分钟。
 - 想加别的地面台：在 `add-local-epg.py` 的 `DEFAULT_MAP` 里加一行 `("仓库频道名", "取数台名")`；频道名要和直播源一致。
 
+## 瘦身版（解析不了大文件时用）
+
+完整版 `epg_cn.xml` 是 5MB / 98 频道 / 2.8 万条，部分播放器（尤其老安卓盒子、酷9 某些版本）
+会报"解析出错"。所以额外产出一份瘦身版：**频道数不变，去掉上游的超长简介，只留今天往前 6 小时到之后 2 天**，
+体积 850KB（gz 73KB）。
+
+- `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_lite.xml`
+- `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_lite.xml.gz`
+
+判断是"文件太大"还是"地址/格式错"，可以先用 7KB 的自检文件试：
+`https://raw.githubusercontent.com/DHB448/epg/main/epg/test.xml`（4 个频道各 12 条）
+能显示 → 地址没问题，是体积问题，换瘦身版；也报错 → 是地址或播放器不认这个格式。
+
 ## 说明与注意
 
 - EPG 按**频道名字**匹配：需要播放器直播源里的频道名与节目单中的频道名一致，才会显示预告。
@@ -82,6 +95,7 @@ scripts/add-4k.py                # 复制同播高清台，补出 4K 频道
 scripts/add-local-epg.py         # 向老张 EPG 补湖北/武汉地面频道
 scripts/sync-to-gitee.sh          # 可选：镜像回写 Gitee 仓库
 epg/epg_cn.xml.gz                 # 节目单基线快照（之后由工作流更新）
+epg/epg_lite.xml(.gz)             # 瘦身版：无简介、2 天窗口
 epg/epg_51zmt.xml.gz
 epg/index.json                    # 更新时间、频道数、大小、来源
 ```
