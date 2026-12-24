@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-24 22:40:00 CST",
+  "updated_at": "2026-12-24 23:05:00 CST",
   "files": [
     {
       "name": "epg_cn.xml",
-      "channels": 89,
-      "size_bytes": 5162749,
-      "note": "含 4K 频道（卫视4K 复制同播高清台节目）"
+      "channels": 98,
+      "size_bytes": 5250660,
+      "note": "含 4K 频道与湖北/武汉地面频道"
     },
     {
       "name": "epg_cn.xml.gz",
-      "channels": 89,
-      "size_bytes": 336744,
-      "note": "含 4K 频道（卫视4K 复制同播高清台节目）"
+      "channels": 98,
+      "size_bytes": 342256,
+      "note": "含 4K 频道与湖北/武汉地面频道"
     },
     {
       "name": "epg_51zmt.xml.gz",
