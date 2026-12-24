@@ -21,6 +21,13 @@ jobs:
       - name: Update EPG from upstreams
         run: bash scripts/update-epg.sh
 
+      # 4K 与高清同播：复制高清台的频道与节目，补出 xx卫视4K 等条目。
+      # 脚本幂等（已存在的 4K id 会跳过），失败也不影响上面的裁剪结果。
+      - name: Add 4K channels
+        run: |
+          python3 scripts/add-4k.py epg/epg_cn.xml epg/epg_cn.xml
+          gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
+
       - name: Commit EPG to this GitHub repo
         run: |
           git config user.name  "epg-bot"
