@@ -23,7 +23,7 @@
 以仓库默认分支为准（GitHub 新建仓库通常是 `main`；若你的是 `master`，把链接里的 `main` 改成 `master`）：
 
 GitHub（备用，国内访问可能偏慢）：
-- `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_cn.xml.gz`（89 频道（含 4K），约 2 天预告）
+- `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_cn.xml.gz`（98 频道，含 4K 与湖北地面频道，约 2 天预告）
 - `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_51zmt.xml.gz`（100 频道，约 2 天预告）
 
 Gitee（国内直连，推荐）：
@@ -47,6 +47,24 @@ Gitee（国内直连，推荐）：
 新增 4K 台时，在 `add-4k.py` 的 `DEFAULT_MAP` 里加一行 `("高清台", "4K台名")` 即可，
 名字要和直播源里写的完全一致（`4K` / `4k` 两种写法都已自动挂成别名，取其一即可）。
 
+## 湖北 / 武汉地面频道
+
+上游 e.xml 只有「湖北卫视」，市县级地面频道一个都没有。以下 9 个台由 `scripts/add-local-epg.py`
+向老张 EPG（`epg.51zmt.top`）逐台取**当天 + 次日**，写进同一份 `epg_cn.xml`：
+
+| 仓库里的频道名 | 实际取数的台名 |
+|---|---|
+| 湖北综合 / 湖北垄上 / 湖北影视 / 湖北教育 | 同名 |
+| 湖北经视 | 湖北经济（经视直播、深夜剧场等经视编排） |
+| 武汉新闻综合 | 武汉新闻 |
+| 武汉科技生活 | 武汉科技 |
+| 武汉电视剧 / 武汉教育 | 同名 |
+
+- **湖北公共新闻、湖北生活、武汉文体**：老张那边只有"精彩节目-暂未提供节目预告信息"占位，属于没有节目单，脚本会跳过、不写占位。
+- 容错：单个台取不到（超时／被限流返回空 body／有效节目少于 5 条）就保留原有内容，不会删掉已经有的节目。
+- 老张接口有频率限制，脚本默认每次请求间隔 2.5 秒，并在空返回时退避重试；整轮约 1 分钟。
+- 想加别的地面台：在 `add-local-epg.py` 的 `DEFAULT_MAP` 里加一行 `("仓库频道名", "取数台名")`；频道名要和直播源一致。
+
 ## 说明与注意
 
 - EPG 按**频道名字**匹配：需要播放器直播源里的频道名与节目单中的频道名一致，才会显示预告。
@@ -60,6 +78,7 @@ Gitee（国内直连，推荐）：
 .github/workflows/epg-sync.yml   # 定时工作流
 scripts/update-epg.sh            # 下载、校验、生成 index.json
 scripts/add-4k.py                # 复制同播高清台，补出 4K 频道
+scripts/add-local-epg.py         # 向老张 EPG 补湖北/武汉地面频道
 scripts/sync-to-gitee.sh          # 可选：镜像回写 Gitee 仓库
 epg/epg_cn.xml.gz                 # 节目单基线快照（之后由工作流更新）
 epg/epg_51zmt.xml.gz
