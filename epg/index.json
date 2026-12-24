@@ -1,22 +1,8 @@
 {
-  "updated_at": "2026-12-24 23:05:00 CST",
+  "updated_at": "2026-12-24 18:10:30 CST",
   "files": [
-    {
-      "name": "epg_cn.xml",
-      "channels": 98,
-      "size_bytes": 5250660,
-      "note": "含 4K 频道与湖北/武汉地面频道"
-    },
-    {
-      "name": "epg_cn.xml.gz",
-      "channels": 98,
-      "size_bytes": 342256,
-      "note": "含 4K 频道与湖北/武汉地面频道"
-    },
-    {
-      "name": "epg_51zmt.xml.gz",
-      "channels": 100,
-      "size_bytes": 100441
-    }
+    { "name": "epg_cn.xml", "channels": 79, "size_bytes": 4577210 },
+    { "name": "epg_cn.xml.gz", "channels": 79, "size_bytes": 299733 },
+    { "name": "epg_51zmt.xml.gz", "channels": 100, "size_bytes": 100441 }
   ]
 }
