@@ -23,12 +23,29 @@
 以仓库默认分支为准（GitHub 新建仓库通常是 `main`；若你的是 `master`，把链接里的 `main` 改成 `master`）：
 
 GitHub（备用，国内访问可能偏慢）：
-- `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_cn.xml.gz`（699 频道，约 7 天预告）
+- `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_cn.xml.gz`（89 频道（含 4K），约 2 天预告）
 - `https://raw.githubusercontent.com/DHB448/epg/main/epg/epg_51zmt.xml.gz`（100 频道，约 2 天预告）
 
 Gitee（国内直连，推荐）：
 - `https://gitee.com/the-cold-wind-howls/epg/raw/master/epg/epg_cn.xml.gz`
 - `https://gitee.com/the-cold-wind-howls/epg/raw/master/epg/epg_51zmt.xml.gz`
+
+## 4K / 超高清频道
+
+上游公开源基本只有 `CCTV4K`，卫视 4K 台没有独立节目单。本仓库的做法是：裁剪完成后由
+`scripts/add-4k.py` 把**与高清台同播的 4K 台**复制出来——直接用对应高清台的节目单。
+
+| 4K 频道 | 取节目单的台 |
+|---|---|
+| CCTV-4K / CCTV4K | CCTV4K（独立节目单，两个写法都保留） |
+| 湖南 / 浙江 / 江苏 / 东方 / 广东 / 深圳 / 山东 / 四川卫视4K | 对应的 xx卫视 高清 |
+| 北京卫视4k | 北京卫视 |
+
+脚本是**幂等**的：已存在的 4K id 会跳过，重复跑不会重复追加；写文件走"临时文件 + 原子替换"，
+中途出错不会把已有节目单写坏；该步骤失败只报警告，不会影响当次裁剪结果。
+
+新增 4K 台时，在 `add-4k.py` 的 `DEFAULT_MAP` 里加一行 `("高清台", "4K台名")` 即可，
+名字要和直播源里写的完全一致（`4K` / `4k` 两种写法都已自动挂成别名，取其一即可）。
 
 ## 说明与注意
 
@@ -42,6 +59,7 @@ Gitee（国内直连，推荐）：
 ```
 .github/workflows/epg-sync.yml   # 定时工作流
 scripts/update-epg.sh            # 下载、校验、生成 index.json
+scripts/add-4k.py                # 复制同播高清台，补出 4K 频道
 scripts/sync-to-gitee.sh          # 可选：镜像回写 Gitee 仓库
 epg/epg_cn.xml.gz                 # 节目单基线快照（之后由工作流更新）
 epg/epg_51zmt.xml.gz
