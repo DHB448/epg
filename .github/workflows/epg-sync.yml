@@ -41,6 +41,14 @@ jobs:
           gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
           echo "湖北地面频道自检：$(grep -c 'channel id=\"湖北综合\"' epg/epg_cn.xml || true) 条节目"
 
+      # 风云足球、兵器科技、世界地理、老故事、第一剧场这些付费频道，以及中国教育 1/2/4 台，
+      # 主源 e.xml 不收录，51zmt 那份齐全（名字写法不同，脚本里按 ALIAS 对齐）。
+      - name: Fill pay channels from 51zmt mirror
+        run: |
+          python3 scripts/fill-51zmt.py epg/epg_cn.xml epg/epg_51zmt.xml.gz || echo "::warning::付费频道补全失败，保留现状"
+          gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
+          echo "付费频道自检：$(grep -c 'channel id=\"风云足球\"' epg/epg_cn.xml || true) 条节目"
+
       # 部分播放器解析不了 5MB 全量文件，额外产出一份去掉简介、只留两天的瘦身版。
       - name: Make lite EPG
         run: |
