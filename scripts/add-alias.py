@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-给指定频道补挂别名 display-name。
+给频道补挂别名 display-name，解决酷9按名字匹配不到节目单的问题。
 
-起因：CCTV16、CCTV4中文国际欧洲/美洲 在酷9里不显示节目单，节目其实都在，
-只是各家源对这些台的名字写法不统一（CCTV-16 / CCTV16奥林匹克 / CCTV4欧洲 …）。
-酷9 认 display-name，这里把常见写法都挂上，命中概率就高。
+两类来源：
+1) 央视各频道的“带后缀”写法：直播源里常见 "CCTV-1综合" "CCTV-5+体育赛事" 这种
+   （m3u 里 tvg-name 带引号的那种），而 EPG 里 id 是 CCTV1，名字对不上就不显示节目单。
+   这里给每个 CCTV 台自动挂 三种写法：CCTV-1 / CCTV-1综合 / CCTV1综合。
+2) 特殊台的杂乱写法：CCTV16（CCTV-16、CCTV16奥林匹克…）、
+   CCTV4中文国际欧洲/美洲（CCTV4欧洲、CCTV4EUO…）。
 
 幂等：已存在的别名跳过；只加 display-name，不复制节目。
 用法: add-alias.py 目标.xml
@@ -14,7 +17,31 @@ import os
 import re
 import sys
 
-ALIASES = {
+# 央视各台的官方中文后缀（与直播源里的写法一致）
+CCTV_CN = {
+    "CCTV1": "综合",
+    "CCTV2": "财经",
+    "CCTV3": "综艺",
+    "CCTV4": "中文国际",
+    "CCTV5": "体育",
+    "CCTV5+": "体育赛事",
+    "CCTV6": "电影",
+    "CCTV7": "国防军事",
+    "CCTV8": "电视剧",
+    "CCTV9": "纪录",
+    "CCTV10": "科教",
+    "CCTV11": "戏曲",
+    "CCTV12": "社会与法",
+    "CCTV13": "新闻",
+    "CCTV14": "少儿",
+    "CCTV15": "音乐",
+    "CCTV17": "农业农村",
+    # 个别源写成“农业”，一并挂上
+}
+
+EXTRA = {
+    "CCTV17": ["CCTV-17农业", "CCTV17农业"],
+    "CCTV4": ["CCTV-4 中文国际"],
     "CCTV16": ["CCTV-16", "CCTV16奥林匹克", "CCTV16 奥林匹克", "奥林匹克频道",
                "CCTV16HD", "CCTV16高清", "CCTV16奥林匹克HD"],
     "CCTV4中文国际欧洲": ["CCTV4欧洲", "CCTV-4欧洲", "CCTV-4 欧洲", "CCTV4EUO",
@@ -24,12 +51,25 @@ ALIASES = {
 }
 
 
+def build_aliases():
+    table = {}
+    for cid, cn in CCTV_CN.items():
+        hyphen = cid.replace("CCTV", "CCTV-")
+        table[cid] = [hyphen, hyphen + cn, cid + cn]
+    for cid, names in EXTRA.items():
+        table.setdefault(cid, [])
+        for n in names:
+            if n not in table[cid]:
+                table[cid].append(n)
+    return table
+
+
 def main(path):
     with open(path, "r", encoding="utf-8", errors="replace") as f:
         text = f.read()
 
     added = []
-    for cid, names in ALIASES.items():
+    for cid, names in build_aliases().items():
         m = re.search(r'<channel id="%s">(.*?)</channel>' % re.escape(cid), text, re.S)
         if not m:
             continue
@@ -50,7 +90,7 @@ def main(path):
     with open(tmp, "w", encoding="utf-8") as f:
         f.write(text)
     os.replace(tmp, path)
-    print("补挂别名：" + "、".join(added))
+    print("补挂别名 %d 个频道：%s" % (len(added), "、".join(added)))
     return 0
 
 
