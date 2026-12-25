@@ -1050,7 +1050,6 @@
 <programme channel="CCTV8" start="20261227000500 +0800" stop="20261227005100 +0800"><title lang="zh">主角(46)</title></programme>
 <programme channel="CCTV8" start="20261227005100 +0800" stop="20261227013700 +0800"><title lang="zh">高兴的酸甜苦辣(25)</title></programme>
 <channel id="CCTV9"><display-name lang="zh">CCTV9</display-name></channel>
-<programme channel="CCTV9" start="20261225054600 +0800" stop="20261225064700 +0800"><title lang="zh">全景自然2026-358</title></programme>
 <programme channel="CCTV9" start="20261225064700 +0800" stop="20261225074300 +0800"><title lang="zh">魅力万象2026-358</title></programme>
 <programme channel="CCTV9" start="20261225074300 +0800" stop="20261225075900 +0800"><title lang="zh">9视频2026-358</title></programme>
 <programme channel="CCTV9" start="20261225075900 +0800" stop="20261225083100 +0800"><title lang="zh">活力·源2026-358</title></programme>
@@ -1889,7 +1888,6 @@
 <programme channel="东方财经" start="20261227010000 +0800" stop="20261227013000 +0800"><title lang="zh">纪录片</title></programme>
 <programme channel="东方财经" start="20261227013000 +0800" stop="20261227014500 +0800"><title lang="zh">文化访谈录</title></programme>
 <channel id="乐游"><display-name lang="zh">乐游</display-name></channel>
-<programme channel="乐游" start="20261225054600 +0800" stop="20261225063600 +0800"><title lang="zh">万物滋养(4):田野</title></programme>
 <programme channel="乐游" start="20261225063600 +0800" stop="20261225064300 +0800"><title lang="zh">长城我们的故事(16)</title></programme>
 <programme channel="乐游" start="20261225064300 +0800" stop="20261225071000 +0800"><title lang="zh">马背之旅(302):肯塔基州</title></programme>
 <programme channel="乐游" start="20261225071000 +0800" stop="20261225072900 +0800"><title lang="zh">川味Ⅱ(2):腊肉</title></programme>
@@ -2876,7 +2874,6 @@
 <programme channel="四海钓鱼" start="20261227000500 +0800" stop="20261227010500 +0800"><title lang="zh">钓赛最前线:长海海钓纪实</title></programme>
 <programme channel="四海钓鱼" start="20261227010500 +0800" stop="20261227020500 +0800"><title lang="zh">钓赛最前线:长海海钓纪实</title></programme>
 <channel id="天津卫视"><display-name lang="zh">天津卫视</display-name></channel>
-<programme channel="天津卫视" start="20261225054600 +0800" stop="20261225063500 +0800"><title lang="zh">大生意人(16)</title></programme>
 <programme channel="天津卫视" start="20261225063500 +0800" stop="20261225070100 +0800"><title lang="zh">纪录片</title></programme>
 <programme channel="天津卫视" start="20261225070100 +0800" stop="20261225073000 +0800"><title lang="zh">津晨播报</title></programme>
 <programme channel="天津卫视" start="20261225073000 +0800" stop="20261225080000 +0800"><title lang="zh">我和她的传奇情仇(25)</title></programme>
@@ -3232,7 +3229,6 @@
 <programme channel="山西卫视" start="20261226211500 +0800" stop="20261226221500 +0800"><title lang="zh">歌从黄河来</title></programme>
 <programme channel="山西卫视" start="20261226221500 +0800" stop="20261227020000 +0800"><title lang="zh">雪迷宫</title></programme>
 <channel id="广东卫视"><display-name lang="zh">广东卫视</display-name></channel>
-<programme channel="广东卫视" start="20261225054400 +0800" stop="20261225063000 +0800"><title lang="zh">剧场</title></programme>
 <programme channel="广东卫视" start="20261225063000 +0800" stop="20261225070100 +0800"><title lang="zh">广东新闻联播</title></programme>
 <programme channel="广东卫视" start="20261225070100 +0800" stop="20261225073200 +0800"><title lang="zh">大美南粤</title></programme>
 <programme channel="广东卫视" start="20261225073200 +0800" stop="20261225074400 +0800"><title lang="zh">动画片</title></programme>
@@ -4103,7 +4099,6 @@
 <programme channel="深圳卫视" start="20261227004100 +0800" stop="20261227011600 +0800"><title lang="zh">探秘时刻</title></programme>
 <programme channel="深圳卫视" start="20261227011600 +0800" stop="20261227013600 +0800"><title lang="zh">超级发布会</title></programme>
 <channel id="游戏风云"><display-name lang="zh">游戏风云</display-name></channel>
-<programme channel="游戏风云" start="20261225054500 +0800" stop="20261225060000 +0800"><title lang="zh">游戏大厅:只只大冒险(1)</title></programme>
 <programme channel="游戏风云" start="20261225060000 +0800" stop="20261225080000 +0800"><title lang="zh">巅峰赛场:2022LPL夏季赛(8)</title></programme>
 <programme channel="游戏风云" start="20261225080000 +0800" stop="20261225083000 +0800"><title lang="zh">休闲街区:小小星球(2)</title></programme>
 <programme channel="游戏风云" start="20261225083000 +0800" stop="20261225090000 +0800"><title lang="zh">休闲街区:小小星球(3)</title></programme>
@@ -5002,7 +4997,6 @@
 <programme channel="金色学堂" start="20261226234600 +0800" stop="20261226234700 +0800"><title lang="zh">金色学堂以9为名频道宣传片</title></programme>
 <programme channel="金色学堂" start="20261226234700 +0800" stop="20261226235800 +0800"><title lang="zh">课间休息、百变丝巾(1)</title></programme>
 <channel id="金鹰卡通"><display-name lang="zh">金鹰卡通</display-name></channel>
-<programme channel="金鹰卡通" start="20261225054600 +0800" stop="20261225055700 +0800"><title lang="zh">熊出没之小小世界(46)</title></programme>
 <programme channel="金鹰卡通" start="20261225055700 +0800" stop="20261225060700 +0800"><title lang="zh">熊出没之小小世界(47)</title></programme>
 <programme channel="金鹰卡通" start="20261225060700 +0800" stop="20261225061800 +0800"><title lang="zh">熊出没之小小世界(48)</title></programme>
 <programme channel="金鹰卡通" start="20261225061800 +0800" stop="20261225062800 +0800"><title lang="zh">熊出没之小小世界(49)</title></programme>
@@ -5939,7 +5933,6 @@
 <programme channel="北京卫视4k" start="20261227001900 +0800" stop="20261227012200 +0800"><title lang="zh">养生堂</title></programme>
 <programme channel="北京卫视4k" start="20261227012200 +0800" stop="20261227014100 +0800"><title lang="zh">纪录片</title></programme>
 <channel id="广东卫视4K"><display-name lang="zh">广东卫视4K</display-name><display-name lang="zh">广东卫视4k</display-name></channel>
-<programme channel="广东卫视4K" start="20261225054400 +0800" stop="20261225063000 +0800"><title lang="zh">剧场</title></programme>
 <programme channel="广东卫视4K" start="20261225063000 +0800" stop="20261225070100 +0800"><title lang="zh">广东新闻联播</title></programme>
 <programme channel="广东卫视4K" start="20261225070100 +0800" stop="20261225073200 +0800"><title lang="zh">大美南粤</title></programme>
 <programme channel="广东卫视4K" start="20261225073200 +0800" stop="20261225074400 +0800"><title lang="zh">动画片</title></programme>
@@ -6736,7 +6729,6 @@
 <programme start="20261226220000 +0800" stop="20261226235000 +0800" channel="CHC家庭影院"><title lang="zh">路易·韦恩的奇幻人生</title></programme>
 <programme start="20261226235000 +0800" stop="20261227000000 +0800" channel="CHC家庭影院"><title lang="zh">外公芳龄38</title></programme>
 <channel id="CCTV4中文国际欧洲"><display-name lang="zh">CCTV4中文国际欧洲</display-name><display-name lang="zh">CCTV4EUO</display-name></channel>
-<programme start="20261225054500 +0800" stop="20261225062000 +0800" channel="CCTV4中文国际欧洲"><title lang="zh">探索发现(海外版)-2026-257</title></programme>
 <programme start="20261225062000 +0800" stop="20261225065000 +0800" channel="CCTV4中文国际欧洲"><title lang="zh">国家记忆-2026-183</title></programme>
 <programme start="20261225065000 +0800" stop="20261225065500 +0800" channel="CCTV4中文国际欧洲"><title lang="zh">记住乡愁-片段展播-2025-12</title></programme>
 <programme start="20261225065500 +0800" stop="20261225070000 +0800" channel="CCTV4中文国际欧洲"><title lang="zh">记住乡愁-片段展播-2025-27</title></programme>
@@ -6881,8 +6873,329 @@
 <programme start="20261226220000 +0800" stop="20261226224500 +0800" channel="CCTV4中文国际美洲"><title lang="zh">精彩音乐汇（海外版）-2026-330</title></programme>
 <programme start="20261226224500 +0800" stop="20261226233000 +0800" channel="CCTV4中文国际美洲"><title lang="zh">动画城(四套)-2026-350</title></programme>
 <programme start="20261226233000 +0800" stop="20261226235900 +0800" channel="CCTV4中文国际美洲"><title lang="zh">国家记忆-2026-183</title></programme>
+<channel id="生活时尚"><display-name lang="zh">生活时尚</display-name></channel>
+<programme start="20261225061300 +0800" stop="20261225063400 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261225063400 +0800" stop="20261225064300 +0800" channel="生活时尚"><title lang="zh">日食记:虎皮猪肘饭</title></programme>
+<programme start="20261225064300 +0800" stop="20261225070300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261225070300 +0800" stop="20261225072500 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261225072500 +0800" stop="20261225080000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261225080000 +0800" stop="20261225080300 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261225080300 +0800" stop="20261225082300 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261225082300 +0800" stop="20261225082900 +0800" channel="生活时尚"><title lang="zh">日食记:辣子鸡火锅</title></programme>
+<programme start="20261225082900 +0800" stop="20261225084800 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261225084800 +0800" stop="20261225091100 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261225091100 +0800" stop="20261225095000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261225095000 +0800" stop="20261225101200 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261225101200 +0800" stop="20261225102100 +0800" channel="生活时尚"><title lang="zh">日食记:虎皮猪肘饭</title></programme>
+<programme start="20261225102100 +0800" stop="20261225104100 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261225104100 +0800" stop="20261225110300 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261225110300 +0800" stop="20261225114100 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261225114100 +0800" stop="20261225120700 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261225120700 +0800" stop="20261225122600 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261225122600 +0800" stop="20261225124900 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261225124900 +0800" stop="20261225132800 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261225132800 +0800" stop="20261225135800 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261225135800 +0800" stop="20261225141800 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261225141800 +0800" stop="20261225144000 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261225144000 +0800" stop="20261225150000 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261225150000 +0800" stop="20261225154000 +0800" channel="生活时尚"><title lang="zh">大医来了:健康营养版</title></programme>
+<programme start="20261225154000 +0800" stop="20261225161800 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261225161800 +0800" stop="20261225162400 +0800" channel="生活时尚"><title lang="zh">日食记:辣子鸡火锅</title></programme>
+<programme start="20261225162400 +0800" stop="20261225164300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261225164300 +0800" stop="20261225170600 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261225170600 +0800" stop="20261225174500 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261225174500 +0800" stop="20261225181100 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261225181100 +0800" stop="20261225183100 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261225183100 +0800" stop="20261225191000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261225191000 +0800" stop="20261225193000 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261225193000 +0800" stop="20261225200700 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(5):清西陵</title></programme>
+<programme start="20261225200700 +0800" stop="20261225203000 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261225203000 +0800" stop="20261225211400 +0800" channel="生活时尚"><title lang="zh">大医来了:健康营养版</title></programme>
+<programme start="20261225211400 +0800" stop="20261225214300 +0800" channel="生活时尚"><title lang="zh">健身私享课Ⅱ(13):爆发燃脂初级</title></programme>
+<programme start="20261225214300 +0800" stop="20261225220300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:矩阵勇士威尔士梗</title></programme>
+<programme start="20261225220300 +0800" stop="20261225223400 +0800" channel="生活时尚"><title lang="zh">一起烘焙吧(1):夏洛特皇冠</title></programme>
+<programme start="20261225223400 +0800" stop="20261225231100 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(5):清西陵</title></programme>
+<programme start="20261225231100 +0800" stop="20261225233200 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261225233200 +0800" stop="20261225235200 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:矩阵勇士威尔士梗</title></programme>
+<programme start="20261225235200 +0800" stop="20261226000000 +0800" channel="生活时尚"><title lang="zh">健身私享课Ⅱ(13):爆发燃脂初级</title></programme>
+<programme start="20261226000000 +0800" stop="20261226001000 +0800" channel="生活时尚"><title lang="zh">健身私享课Ⅱ(12)</title></programme>
+<programme start="20261226001000 +0800" stop="20261226004800 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226004800 +0800" stop="20261226011300 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226011300 +0800" stop="20261226013300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261226013300 +0800" stop="20261226015600 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261226015600 +0800" stop="20261226023500 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261226023500 +0800" stop="20261226025600 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261226025600 +0800" stop="20261226030100 +0800" channel="生活时尚"><title lang="zh">日食记:虎皮猪肘饭</title></programme>
+<programme start="20261226030100 +0800" stop="20261226030600 +0800" channel="生活时尚"><title lang="zh">乐游虹口:虹口三章</title></programme>
+<programme start="20261226030600 +0800" stop="20261226032500 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261226032500 +0800" stop="20261226034800 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261226034800 +0800" stop="20261226040000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226040000 +0800" stop="20261226042500 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226042500 +0800" stop="20261226044600 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226044600 +0800" stop="20261226045100 +0800" channel="生活时尚"><title lang="zh">日食记:辣子鸡火锅</title></programme>
+<programme start="20261226045100 +0800" stop="20261226051000 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261226051000 +0800" stop="20261226053300 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261226053300 +0800" stop="20261226061300 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261226061300 +0800" stop="20261226063400 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261226063400 +0800" stop="20261226064300 +0800" channel="生活时尚"><title lang="zh">日食记:虎皮猪肘饭</title></programme>
+<programme start="20261226064300 +0800" stop="20261226070300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261226070300 +0800" stop="20261226072500 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261226072500 +0800" stop="20261226080000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226080000 +0800" stop="20261226080300 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226080300 +0800" stop="20261226082300 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226082300 +0800" stop="20261226082900 +0800" channel="生活时尚"><title lang="zh">日食记:辣子鸡火锅</title></programme>
+<programme start="20261226082900 +0800" stop="20261226084800 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261226084800 +0800" stop="20261226091100 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261226091100 +0800" stop="20261226095000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261226095000 +0800" stop="20261226101200 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261226101200 +0800" stop="20261226102100 +0800" channel="生活时尚"><title lang="zh">日食记:虎皮猪肘饭</title></programme>
+<programme start="20261226102100 +0800" stop="20261226104100 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261226104100 +0800" stop="20261226110300 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261226110300 +0800" stop="20261226114100 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226114100 +0800" stop="20261226120700 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226120700 +0800" stop="20261226122600 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261226122600 +0800" stop="20261226124900 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261226124900 +0800" stop="20261226132800 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261226132800 +0800" stop="20261226135800 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261226135800 +0800" stop="20261226141800 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261226141800 +0800" stop="20261226144000 +0800" channel="生活时尚"><title lang="zh">记录冬日(5)</title></programme>
+<programme start="20261226144000 +0800" stop="20261226150000 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226150000 +0800" stop="20261226154000 +0800" channel="生活时尚"><title lang="zh">大医来了:健康营养版</title></programme>
+<programme start="20261226154000 +0800" stop="20261226161800 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226161800 +0800" stop="20261226162400 +0800" channel="生活时尚"><title lang="zh">日食记:辣子鸡火锅</title></programme>
+<programme start="20261226162400 +0800" stop="20261226164300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:打破二哈的谣言</title></programme>
+<programme start="20261226164300 +0800" stop="20261226170600 +0800" channel="生活时尚"><title lang="zh">记录冬日(4)</title></programme>
+<programme start="20261226170600 +0800" stop="20261226174500 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅲ(4):山高路远</title></programme>
+<programme start="20261226174500 +0800" stop="20261226181100 +0800" channel="生活时尚"><title lang="zh">大医来了:隐裂牙的防与治</title></programme>
+<programme start="20261226181100 +0800" stop="20261226183100 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:狗中花美男金毛犬</title></programme>
+<programme start="20261226183100 +0800" stop="20261226191000 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(3):外八庙</title></programme>
+<programme start="20261226191000 +0800" stop="20261226193000 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226193000 +0800" stop="20261226200700 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(5):清西陵</title></programme>
+<programme start="20261226200700 +0800" stop="20261226203000 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226203000 +0800" stop="20261226211400 +0800" channel="生活时尚"><title lang="zh">大医来了:健康营养版</title></programme>
+<programme start="20261226211400 +0800" stop="20261226214300 +0800" channel="生活时尚"><title lang="zh">健身私享课Ⅱ(13):爆发燃脂初级</title></programme>
+<programme start="20261226214300 +0800" stop="20261226220300 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:矩阵勇士威尔士梗</title></programme>
+<programme start="20261226220300 +0800" stop="20261226223400 +0800" channel="生活时尚"><title lang="zh">一起烘焙吧(1):夏洛特皇冠</title></programme>
+<programme start="20261226223400 +0800" stop="20261226231100 +0800" channel="生活时尚"><title lang="zh">大河之北Ⅱ(5):清西陵</title></programme>
+<programme start="20261226231100 +0800" stop="20261226233200 +0800" channel="生活时尚"><title lang="zh">大医来了</title></programme>
+<programme start="20261226233200 +0800" stop="20261226235200 +0800" channel="生活时尚"><title lang="zh">加油!宠星人Ⅰ:矩阵勇士威尔士梗</title></programme>
+<programme start="20261226235200 +0800" stop="20261227000000 +0800" channel="生活时尚"><title lang="zh">健身私享课Ⅱ(13):爆发燃脂初级</title></programme>
+<channel id="嘉佳卡通"><display-name lang="zh">嘉佳卡通</display-name></channel>
+<programme start="20261225060000 +0800" stop="20261225061100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225061100 +0800" stop="20261225062200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225062200 +0800" stop="20261225063300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225063300 +0800" stop="20261225064400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225064400 +0800" stop="20261225065500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225065500 +0800" stop="20261225070600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225070600 +0800" stop="20261225071700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225071700 +0800" stop="20261225072800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225072800 +0800" stop="20261225073900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225073900 +0800" stop="20261225075000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225075000 +0800" stop="20261225080000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225080000 +0800" stop="20261225080100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225080100 +0800" stop="20261225081000 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225081000 +0800" stop="20261225082100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225082100 +0800" stop="20261225083200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225083200 +0800" stop="20261225084300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225084300 +0800" stop="20261225085400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225085400 +0800" stop="20261225090500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225090500 +0800" stop="20261225091300 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225091300 +0800" stop="20261225092400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225092400 +0800" stop="20261225093500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225093500 +0800" stop="20261225094900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225094900 +0800" stop="20261225100000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225100000 +0800" stop="20261225100800 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225100800 +0800" stop="20261225103700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225103700 +0800" stop="20261225112000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225112000 +0800" stop="20261225112900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225112900 +0800" stop="20261225113600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225113600 +0800" stop="20261225114300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225114300 +0800" stop="20261225114900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225114900 +0800" stop="20261225115700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225115700 +0800" stop="20261225120400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225120400 +0800" stop="20261225121100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225121100 +0800" stop="20261225121800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225121800 +0800" stop="20261225122500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225122500 +0800" stop="20261225123100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225123100 +0800" stop="20261225123800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225123800 +0800" stop="20261225124800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225124800 +0800" stop="20261225125600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225125600 +0800" stop="20261225130200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225130200 +0800" stop="20261225131000 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225131000 +0800" stop="20261225131600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225131600 +0800" stop="20261225132100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225132100 +0800" stop="20261225132700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225132700 +0800" stop="20261225133500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225133500 +0800" stop="20261225134200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225134200 +0800" stop="20261225134900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225134900 +0800" stop="20261225135600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225135600 +0800" stop="20261225140300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225140300 +0800" stop="20261225141100 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225141100 +0800" stop="20261225160000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225160000 +0800" stop="20261225160900 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225160900 +0800" stop="20261225161900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225161900 +0800" stop="20261225163000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225163000 +0800" stop="20261225164000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225164000 +0800" stop="20261225165100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225165100 +0800" stop="20261225170200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225170200 +0800" stop="20261225171500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225171500 +0800" stop="20261225172600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225172600 +0800" stop="20261225173900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225173900 +0800" stop="20261225175000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225175000 +0800" stop="20261225180300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225180300 +0800" stop="20261225181400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225181400 +0800" stop="20261225182700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225182700 +0800" stop="20261225183800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225183800 +0800" stop="20261225185100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225185100 +0800" stop="20261225190400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225190400 +0800" stop="20261225191800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225191800 +0800" stop="20261225193300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225193300 +0800" stop="20261225194500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225194500 +0800" stop="20261225200200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225200200 +0800" stop="20261225201600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225201600 +0800" stop="20261225203000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225203000 +0800" stop="20261225204500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225204500 +0800" stop="20261225210000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225210000 +0800" stop="20261225211500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225211500 +0800" stop="20261225212700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225212700 +0800" stop="20261225214000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225214000 +0800" stop="20261225215200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225215200 +0800" stop="20261225220400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225220400 +0800" stop="20261225221200 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225221200 +0800" stop="20261225222500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225222500 +0800" stop="20261225223700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225223700 +0800" stop="20261225224900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225224900 +0800" stop="20261225230200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225230200 +0800" stop="20261225231000 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261225231000 +0800" stop="20261225232200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225232200 +0800" stop="20261225233400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225233400 +0800" stop="20261225234700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261225234700 +0800" stop="20261226000000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226000000 +0800" stop="20261226000400 +0800" channel="嘉佳卡通"><title lang="zh">少年禹传奇Ⅰ(20)</title></programme>
+<programme start="20261226000400 +0800" stop="20261226001500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226001500 +0800" stop="20261226002600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226002600 +0800" stop="20261226003700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226003700 +0800" stop="20261226004800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226004800 +0800" stop="20261226005900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226005900 +0800" stop="20261226011000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226011000 +0800" stop="20261226012100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226012100 +0800" stop="20261226013200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226013200 +0800" stop="20261226014300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226014300 +0800" stop="20261226015400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226015400 +0800" stop="20261226020500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226020500 +0800" stop="20261226021600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226021600 +0800" stop="20261226022700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226022700 +0800" stop="20261226023800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226023800 +0800" stop="20261226024900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226024900 +0800" stop="20261226030000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226030000 +0800" stop="20261226031100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226031100 +0800" stop="20261226032200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226032200 +0800" stop="20261226033300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226033300 +0800" stop="20261226034400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226034400 +0800" stop="20261226035500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226035500 +0800" stop="20261226040000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226040000 +0800" stop="20261226040600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226040600 +0800" stop="20261226041700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226041700 +0800" stop="20261226042800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226042800 +0800" stop="20261226043900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226043900 +0800" stop="20261226045000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226045000 +0800" stop="20261226050100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226050100 +0800" stop="20261226051200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226051200 +0800" stop="20261226052300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226052300 +0800" stop="20261226053400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226053400 +0800" stop="20261226054500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226054500 +0800" stop="20261226060000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226060000 +0800" stop="20261226061100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226061100 +0800" stop="20261226062200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226062200 +0800" stop="20261226063300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226063300 +0800" stop="20261226064400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226064400 +0800" stop="20261226065500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226065500 +0800" stop="20261226070600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226070600 +0800" stop="20261226071700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226071700 +0800" stop="20261226072800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226072800 +0800" stop="20261226073900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226073900 +0800" stop="20261226075000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226075000 +0800" stop="20261226080000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226080000 +0800" stop="20261226080100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226080100 +0800" stop="20261226081000 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226081000 +0800" stop="20261226082100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226082100 +0800" stop="20261226083200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226083200 +0800" stop="20261226084300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226084300 +0800" stop="20261226085400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226085400 +0800" stop="20261226090500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226090500 +0800" stop="20261226091300 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226091300 +0800" stop="20261226092400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226092400 +0800" stop="20261226093500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226093500 +0800" stop="20261226094900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226094900 +0800" stop="20261226100000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226100000 +0800" stop="20261226100800 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226100800 +0800" stop="20261226103700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226103700 +0800" stop="20261226112000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226112000 +0800" stop="20261226112900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226112900 +0800" stop="20261226113600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226113600 +0800" stop="20261226114300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226114300 +0800" stop="20261226114900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226114900 +0800" stop="20261226115700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226115700 +0800" stop="20261226120400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226120400 +0800" stop="20261226121100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226121100 +0800" stop="20261226121800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226121800 +0800" stop="20261226122500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226122500 +0800" stop="20261226123100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226123100 +0800" stop="20261226123800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226123800 +0800" stop="20261226124800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226124800 +0800" stop="20261226125600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226125600 +0800" stop="20261226130200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226130200 +0800" stop="20261226131000 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226131000 +0800" stop="20261226131600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226131600 +0800" stop="20261226132100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226132100 +0800" stop="20261226132700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226132700 +0800" stop="20261226133500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226133500 +0800" stop="20261226134200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226134200 +0800" stop="20261226134900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226134900 +0800" stop="20261226135600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226135600 +0800" stop="20261226140300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226140300 +0800" stop="20261226141100 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226141100 +0800" stop="20261226160000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226160000 +0800" stop="20261226160900 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226160900 +0800" stop="20261226161900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226161900 +0800" stop="20261226163000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226163000 +0800" stop="20261226164000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226164000 +0800" stop="20261226165100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226165100 +0800" stop="20261226170200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226170200 +0800" stop="20261226171500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226171500 +0800" stop="20261226172600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226172600 +0800" stop="20261226173900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226173900 +0800" stop="20261226175000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226175000 +0800" stop="20261226180300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226180300 +0800" stop="20261226181400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226181400 +0800" stop="20261226182700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226182700 +0800" stop="20261226183800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226183800 +0800" stop="20261226185100 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226185100 +0800" stop="20261226190400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226190400 +0800" stop="20261226191800 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226191800 +0800" stop="20261226193300 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226193300 +0800" stop="20261226194500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226194500 +0800" stop="20261226200200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226200200 +0800" stop="20261226201600 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226201600 +0800" stop="20261226203000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226203000 +0800" stop="20261226204500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226204500 +0800" stop="20261226210000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226210000 +0800" stop="20261226211500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226211500 +0800" stop="20261226212700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226212700 +0800" stop="20261226214000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226214000 +0800" stop="20261226215200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226215200 +0800" stop="20261226220400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226220400 +0800" stop="20261226221200 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226221200 +0800" stop="20261226222500 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226222500 +0800" stop="20261226223700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226223700 +0800" stop="20261226224900 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226224900 +0800" stop="20261226230200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226230200 +0800" stop="20261226231000 +0800" channel="嘉佳卡通"><title lang="zh">好物请就位</title></programme>
+<programme start="20261226231000 +0800" stop="20261226232200 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226232200 +0800" stop="20261226233400 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226233400 +0800" stop="20261226234700 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
+<programme start="20261226234700 +0800" stop="20261227000000 +0800" channel="嘉佳卡通"><title lang="zh">动画片</title></programme>
 <channel id="中国教育-1"><display-name lang="zh">中国教育-1</display-name><display-name lang="zh">中国教育1台</display-name></channel>
-<programme start="20261225111500 +0800" stop="20261225114500 +0800" channel="中国教育-1"><title>上午剧场</title></programme>
 <programme start="20261225114500 +0800" stop="20261225120500 +0800" channel="中国教育-1"><title>放飞梦想青春歌会</title></programme>
 <programme start="20261225120500 +0800" stop="20261225122600 +0800" channel="中国教育-1"><title>乐龄新闻直播间</title></programme>
 <programme start="20261225122600 +0800" stop="20261225133000 +0800" channel="中国教育-1"><title>一职为你</title></programme>
@@ -7157,8 +7470,6 @@
 <programme start="20261225224700 +0800" stop="20261225234700 +0800" channel="风云音乐"><title>聆听时刻-2024-26四季剧场-冬季音乐会</title></programme>
 <programme start="20261225234700 +0800" stop="20261226003800 +0800" channel="风云音乐"><title>2025唱支山歌给党听-1</title></programme>
 <channel id="汽摩"><display-name lang="zh">汽摩</display-name></channel>
-<programme start="20261225114100 +0800" stop="20261225114400 +0800" channel="汽摩"><title>名车欣赏</title></programme>
-<programme start="20261225114400 +0800" stop="20261225114500 +0800" channel="汽摩"><title>爱车小百科</title></programme>
 <programme start="20261225114500 +0800" stop="20261225120400 +0800" channel="汽摩"><title>爱车聊天室</title></programme>
 <programme start="20261225120400 +0800" stop="20261225120500 +0800" channel="汽摩"><title>名车欣赏</title></programme>
 <programme start="20261225120500 +0800" stop="20261225121000 +0800" channel="汽摩"><title>爱车小百科</title></programme>
@@ -7370,7 +7681,6 @@
 <programme start="20261225234000 +0800" stop="20261225235000 +0800" channel="环球奇观"><title>悦课堂(30)</title></programme>
 <programme start="20261225235000 +0800" stop="20261226000000 +0800" channel="环球奇观"><title>悦课堂(31)</title></programme>
 <channel id="国学频道"><display-name lang="zh">国学频道</display-name><display-name lang="zh">国学</display-name></channel>
-<programme start="20261225114000 +0800" stop="20261225114400 +0800" channel="国学频道"><title>固定垫片</title></programme>
 <programme start="20261225114400 +0800" stop="20261225121400 +0800" channel="国学频道"><title>书画大讲堂</title></programme>
 <programme start="20261225121400 +0800" stop="20261225130600 +0800" channel="国学频道"><title>国风文脉</title></programme>
 <programme start="20261225130600 +0800" stop="20261225131000 +0800" channel="国学频道"><title>固定垫片</title></programme>
