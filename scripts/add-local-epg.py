@@ -47,6 +47,8 @@ DEFAULT_MAP = [
     ("武汉电视剧", "武汉电视剧"),
     ("武汉教育", "武汉教育"),
     ("CHC家庭影院", "CHC家庭电影"),   # 上游 e.xml 自 12-25 起断供，改从老张取（那边叫"CHC家庭电影"）
+    ("CCTV4中文国际欧洲", "CCTV4EUO"),   # 上游 e.xml 没有，老张叫 CCTV4EUO
+    ("CCTV4中文国际美洲", "CCTV4AME"),
 ]
 
 PLACEHOLDER = "暂未提供"
