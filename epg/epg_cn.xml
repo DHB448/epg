@@ -73,9 +73,6 @@
 <channel id="CHC动作电影">
 		<display-name lang="zh">CHC动作电影</display-name>
 	</channel>
-<channel id="CHC家庭影院">
-		<display-name lang="zh">CHC家庭影院</display-name>
-	</channel>
 <channel id="CHC影迷电影">
 		<display-name lang="zh">CHC影迷电影</display-name>
 	</channel>
@@ -22674,315 +22671,6 @@
 	</programme>
 <programme channel="CHC动作电影" start="20261225235500 +0800" stop="20261226000000 +0800">
 		<title lang="zh">缉毒生死线</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218000000 +0800" stop="20261218014000 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218014000 +0800" stop="20261218034500 +0800">
-		<title lang="zh">没有一顿火锅解决不了的事</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218034500 +0800" stop="20261218051000 +0800">
-		<title lang="zh">江湖通缉令</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218051000 +0800" stop="20261218065000 +0800">
-		<title lang="zh">坑爹游戏</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218065000 +0800" stop="20261218082000 +0800">
-		<title lang="zh">龙岭迷窟</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218082000 +0800" stop="20261218094000 +0800">
-		<title lang="zh">宇宙追缉令</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218094000 +0800" stop="20261218111000 +0800">
-		<title lang="zh">展昭探案</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218111000 +0800" stop="20261218124000 +0800">
-		<title lang="zh">爱丽舍宫谜案</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218124000 +0800" stop="20261218144000 +0800">
-		<title lang="zh">第二个妈妈</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218144000 +0800" stop="20261218165500 +0800">
-		<title lang="zh">小小的我</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218165500 +0800" stop="20261218184000 +0800">
-		<title lang="zh">喜盈门</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218184000 +0800" stop="20261218202500 +0800">
-		<title lang="zh">飞行家</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218202500 +0800" stop="20261218220000 +0800">
-		<title lang="zh">谁是大英雄</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218220000 +0800" stop="20261218233500 +0800">
-		<title lang="zh">二凤</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261218233500 +0800" stop="20261218235900 +0800">
-		<title lang="zh">花花型警</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219000000 +0800" stop="20261219011000 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219011000 +0800" stop="20261219031000 +0800">
-		<title lang="zh">古董局中局</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219031000 +0800" stop="20261219044000 +0800">
-		<title lang="zh">唐门斗罗传</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219044000 +0800" stop="20261219061000 +0800">
-		<title lang="zh">鸽子起舞</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219061000 +0800" stop="20261219074000 +0800">
-		<title lang="zh">魔殿屠龙</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219074000 +0800" stop="20261219105500 +0800">
-		<title lang="zh">指环王王者无敌</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219105500 +0800" stop="20261219122000 +0800">
-		<title lang="zh">马达加斯加</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219122000 +0800" stop="20261219150500 +0800">
-		<title lang="zh">指环王护戒使者</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219150500 +0800" stop="20261219164500 +0800">
-		<title lang="zh">惊蛰无声</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219164500 +0800" stop="20261219182000 +0800">
-		<title lang="zh">南北妈打</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219182000 +0800" stop="20261219200000 +0800">
-		<title lang="zh">命悬一枪</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219200000 +0800" stop="20261219220000 +0800">
-		<title lang="zh">得闲谨制</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261219220000 +0800" stop="20261219235900 +0800">
-		<title lang="zh">姥姥的外孙</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220000000 +0800" stop="20261220000500 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220000500 +0800" stop="20261220015000 +0800">
-		<title lang="zh">我是女王</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220015000 +0800" stop="20261220032500 +0800">
-		<title lang="zh">谁是大英雄</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220032500 +0800" stop="20261220051000 +0800">
-		<title lang="zh">铁旗门</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220051000 +0800" stop="20261220064000 +0800">
-		<title lang="zh">十字锁喉手</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220064000 +0800" stop="20261220081000 +0800">
-		<title lang="zh">旋风女队</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220081000 +0800" stop="20261220095000 +0800">
-		<title lang="zh">天堂门票</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220095000 +0800" stop="20261220111500 +0800">
-		<title lang="zh">黑衣人(2)</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220111500 +0800" stop="20261220125000 +0800">
-		<title lang="zh">插翅难逃</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220125000 +0800" stop="20261220144000 +0800">
-		<title lang="zh">红舞鞋下一步</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220144000 +0800" stop="20261220161000 +0800">
-		<title lang="zh">萧十一郎</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220161000 +0800" stop="20261220182500 +0800">
-		<title lang="zh">南京照相馆</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220182500 +0800" stop="20261220201000 +0800">
-		<title lang="zh">大突围</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220201000 +0800" stop="20261220220000 +0800">
-		<title lang="zh">八月</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220220000 +0800" stop="20261220234000 +0800">
-		<title lang="zh">野蛮人入侵</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261220234000 +0800" stop="20261220235900 +0800">
-		<title lang="zh">年会不能停</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221000000 +0800" stop="20261221013500 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221013500 +0800" stop="20261221030000 +0800">
-		<title lang="zh">失而复得</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221030000 +0800" stop="20261221053500 +0800">
-		<title lang="zh">满江红</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221053500 +0800" stop="20261221073000 +0800">
-		<title lang="zh">我不是药神</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221073000 +0800" stop="20261221091000 +0800">
-		<title lang="zh">赛马女孩</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221091000 +0800" stop="20261221111500 +0800">
-		<title lang="zh">蜘蛛侠英雄远征</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221111500 +0800" stop="20261221130500 +0800">
-		<title lang="zh">大突围</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221130500 +0800" stop="20261221144000 +0800">
-		<title lang="zh">蓝色茉莉</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221144000 +0800" stop="20261221165500 +0800">
-		<title lang="zh">爆裂点</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221165500 +0800" stop="20261221183000 +0800">
-		<title lang="zh">英雄</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221183000 +0800" stop="20261221202000 +0800">
-		<title lang="zh">冰峰暴</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221202000 +0800" stop="20261221220000 +0800">
-		<title lang="zh">清算</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221220000 +0800" stop="20261221233500 +0800">
-		<title lang="zh">霹雳天使</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261221233500 +0800" stop="20261221235900 +0800">
-		<title lang="zh">邻里邻医</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222000000 +0800" stop="20261222010500 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222010500 +0800" stop="20261222025000 +0800">
-		<title lang="zh">喜盈门</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222025000 +0800" stop="20261222042000 +0800">
-		<title lang="zh">武僧</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222042000 +0800" stop="20261222055500 +0800">
-		<title lang="zh">大灌篮</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222055500 +0800" stop="20261222073500 +0800">
-		<title lang="zh">坑爹游戏</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222073500 +0800" stop="20261222091000 +0800">
-		<title lang="zh">花花型警</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222091000 +0800" stop="20261222112500 +0800">
-		<title lang="zh">南京照相馆</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222112500 +0800" stop="20261222125500 +0800">
-		<title lang="zh">火线干探网络缉凶</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222125500 +0800" stop="20261222144000 +0800">
-		<title lang="zh">放牛班足球队</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222144000 +0800" stop="20261222165000 +0800">
-		<title lang="zh">碧海情深</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222165000 +0800" stop="20261222184000 +0800">
-		<title lang="zh">大突围</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222184000 +0800" stop="20261222202000 +0800">
-		<title lang="zh">冬至</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222202000 +0800" stop="20261222220000 +0800">
-		<title lang="zh">秋之白华</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222220000 +0800" stop="20261222233000 +0800">
-		<title lang="zh">小哥哥</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261222233000 +0800" stop="20261222235900 +0800">
-		<title lang="zh">我是女王</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223000000 +0800" stop="20261223011500 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223011500 +0800" stop="20261223030000 +0800">
-		<title lang="zh">天边加油站</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223030000 +0800" stop="20261223043500 +0800">
-		<title lang="zh">三峡人家</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223043500 +0800" stop="20261223061000 +0800">
-		<title lang="zh">冬至</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223061000 +0800" stop="20261223082500 +0800">
-		<title lang="zh">超人</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223082500 +0800" stop="20261223095500 +0800">
-		<title lang="zh">展昭探案</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223095500 +0800" stop="20261223115500 +0800">
-		<title lang="zh">老无所依</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223115500 +0800" stop="20261223134000 +0800">
-		<title lang="zh">我是女王</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223134000 +0800" stop="20261223154500 +0800">
-		<title lang="zh">星际迷航</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223154500 +0800" stop="20261223172000 +0800">
-		<title lang="zh">花花型警</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223172000 +0800" stop="20261223184500 +0800">
-		<title lang="zh">绝命孤城</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223184500 +0800" stop="20261223202500 +0800">
-		<title lang="zh">外公芳龄(38)</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223202500 +0800" stop="20261223220000 +0800">
-		<title lang="zh">迎篮而上</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223220000 +0800" stop="20261223234000 +0800">
-		<title lang="zh">霹雳天使(2)</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261223234000 +0800" stop="20261223235900 +0800">
-		<title lang="zh">我是谁</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224000000 +0800" stop="20261224013000 +0800">
-		<title lang="zh">精彩呈现</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224013000 +0800" stop="20261224034500 +0800">
-		<title lang="zh">捕风追影</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224034500 +0800" stop="20261224051500 +0800">
-		<title lang="zh">魔殿屠龙</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224051500 +0800" stop="20261224071500 +0800">
-		<title lang="zh">古董局中局</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224071500 +0800" stop="20261224085500 +0800">
-		<title lang="zh">外公芳龄(38)</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224085500 +0800" stop="20261224102500 +0800">
-		<title lang="zh">我的喀喇昆仑</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224102500 +0800" stop="20261224122000 +0800">
-		<title lang="zh">勇敢者游戏决战丛林</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224122000 +0800" stop="20261224140000 +0800">
-		<title lang="zh">一年级生</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224140000 +0800" stop="20261224153500 +0800">
-		<title lang="zh">大灌篮</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224153500 +0800" stop="20261224170500 +0800">
-		<title lang="zh">天堂谷大冒险</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224170500 +0800" stop="20261224184500 +0800">
-		<title lang="zh">陌路狂刀</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224184500 +0800" stop="20261224202000 +0800">
-		<title lang="zh">撒娇女人最好命</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224202000 +0800" stop="20261224220000 +0800">
-		<title lang="zh">冬至</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224220000 +0800" stop="20261224235000 +0800">
-		<title lang="zh">晨光正好</title>
-	</programme>
-<programme channel="CHC家庭影院" start="20261224235000 +0800" stop="20261224235900 +0800">
-		<title lang="zh">三峡人家</title>
 	</programme>
 <programme channel="CHC影迷电影" start="20261218005900 +0800" stop="20261218060000 +0800">
 		<title lang="zh">死侍-我爱我家</title>
@@ -93692,5 +93380,117 @@
   </programme>
   <programme start="20261226235900 +0800" stop="20261227060700 +0800" channel="武汉教育">
     <title lang="zh">结束</title>
+  </programme>
+  <channel id="CHC家庭影院">
+    <display-name lang="zh">CHC家庭影院</display-name>
+    <display-name lang="zh">CHC家庭电影</display-name>
+  </channel>
+  <programme start="20261225000000 +0800" stop="20261225012000 +0800" channel="CHC家庭影院">
+    <title lang="zh">三峡人家</title>
+  </programme>
+  <programme start="20261225012000 +0800" stop="20261225024500 +0800" channel="CHC家庭影院">
+    <title lang="zh">获奖</title>
+  </programme>
+  <programme start="20261225024500 +0800" stop="20261225040000 +0800" channel="CHC家庭影院">
+    <title lang="zh">年会不能停!</title>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225044000 +0800" channel="CHC家庭影院">
+    <title lang="zh">年会不能停!</title>
+  </programme>
+  <programme start="20261225044000 +0800" stop="20261225061500 +0800" channel="CHC家庭影院">
+    <title lang="zh">大闹天竺</title>
+  </programme>
+  <programme start="20261225061500 +0800" stop="20261225080000 +0800" channel="CHC家庭影院">
+    <title lang="zh">家庭导视、漫长的告白</title>
+  </programme>
+  <programme start="20261225080000 +0800" stop="20261225080500 +0800" channel="CHC家庭影院">
+    <title lang="zh">家庭导视、漫长的告白</title>
+  </programme>
+  <programme start="20261225080500 +0800" stop="20261225095000 +0800" channel="CHC家庭影院">
+    <title lang="zh">怒箭</title>
+  </programme>
+  <programme start="20261225095000 +0800" stop="20261225112000 +0800" channel="CHC家庭影院">
+    <title lang="zh">功夫熊猫</title>
+  </programme>
+  <programme start="20261225112000 +0800" stop="20261225131500 +0800" channel="CHC家庭影院">
+    <title lang="zh">巨额来电</title>
+  </programme>
+  <programme start="20261225131500 +0800" stop="20261225145000 +0800" channel="CHC家庭影院">
+    <title lang="zh">火海证人</title>
+  </programme>
+  <programme start="20261225145000 +0800" stop="20261225145500 +0800" channel="CHC家庭影院">
+    <title lang="zh">家庭导视</title>
+  </programme>
+  <programme start="20261225145500 +0800" stop="20261225162500 +0800" channel="CHC家庭影院">
+    <title lang="zh">爱丽舍宫谜案</title>
+  </programme>
+  <programme start="20261225162500 +0800" stop="20261225182500 +0800" channel="CHC家庭影院">
+    <title lang="zh">盗墓笔记</title>
+  </programme>
+  <programme start="20261225182500 +0800" stop="20261225200000 +0800" channel="CHC家庭影院">
+    <title lang="zh">扫毒风暴</title>
+  </programme>
+  <programme start="20261225200000 +0800" stop="20261225220000 +0800" channel="CHC家庭影院">
+    <title lang="zh">扫毒-人在天涯</title>
+  </programme>
+  <programme start="20261225220000 +0800" stop="20261225235000 +0800" channel="CHC家庭影院">
+    <title lang="zh">路易·韦恩的奇幻人生</title>
+  </programme>
+  <programme start="20261225235000 +0800" stop="20261226000000 +0800" channel="CHC家庭影院">
+    <title lang="zh">外公芳龄38</title>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226012000 +0800" channel="CHC家庭影院">
+    <title lang="zh">三峡人家</title>
+  </programme>
+  <programme start="20261226012000 +0800" stop="20261226024500 +0800" channel="CHC家庭影院">
+    <title lang="zh">获奖</title>
+  </programme>
+  <programme start="20261226024500 +0800" stop="20261226040000 +0800" channel="CHC家庭影院">
+    <title lang="zh">年会不能停!</title>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226044000 +0800" channel="CHC家庭影院">
+    <title lang="zh">年会不能停!</title>
+  </programme>
+  <programme start="20261226044000 +0800" stop="20261226061500 +0800" channel="CHC家庭影院">
+    <title lang="zh">大闹天竺</title>
+  </programme>
+  <programme start="20261226061500 +0800" stop="20261226080000 +0800" channel="CHC家庭影院">
+    <title lang="zh">家庭导视、漫长的告白</title>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226080500 +0800" channel="CHC家庭影院">
+    <title lang="zh">家庭导视、漫长的告白</title>
+  </programme>
+  <programme start="20261226080500 +0800" stop="20261226095000 +0800" channel="CHC家庭影院">
+    <title lang="zh">怒箭</title>
+  </programme>
+  <programme start="20261226095000 +0800" stop="20261226112000 +0800" channel="CHC家庭影院">
+    <title lang="zh">功夫熊猫</title>
+  </programme>
+  <programme start="20261226112000 +0800" stop="20261226131500 +0800" channel="CHC家庭影院">
+    <title lang="zh">巨额来电</title>
+  </programme>
+  <programme start="20261226131500 +0800" stop="20261226145000 +0800" channel="CHC家庭影院">
+    <title lang="zh">火海证人</title>
+  </programme>
+  <programme start="20261226145000 +0800" stop="20261226145500 +0800" channel="CHC家庭影院">
+    <title lang="zh">家庭导视</title>
+  </programme>
+  <programme start="20261226145500 +0800" stop="20261226162500 +0800" channel="CHC家庭影院">
+    <title lang="zh">爱丽舍宫谜案</title>
+  </programme>
+  <programme start="20261226162500 +0800" stop="20261226182500 +0800" channel="CHC家庭影院">
+    <title lang="zh">盗墓笔记</title>
+  </programme>
+  <programme start="20261226182500 +0800" stop="20261226200000 +0800" channel="CHC家庭影院">
+    <title lang="zh">扫毒风暴</title>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226220000 +0800" channel="CHC家庭影院">
+    <title lang="zh">扫毒-人在天涯</title>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226235000 +0800" channel="CHC家庭影院">
+    <title lang="zh">路易·韦恩的奇幻人生</title>
+  </programme>
+  <programme start="20261226235000 +0800" stop="20261227000000 +0800" channel="CHC家庭影院">
+    <title lang="zh">外公芳龄38</title>
   </programme>
 </tv>
