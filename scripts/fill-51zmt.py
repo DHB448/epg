@@ -109,7 +109,9 @@ def main(dst_xml, src_xml):
         if not rows:
             skipped.append("%s(源里没有)" % target_id)
             continue
-        shift = today - max(r[0] for r in rows).date()
+        # 以源里最早的一天为锚点平移到今天：源若已是今天+明天就平移 0 天，
+        # 若还是昨天+今天则整体后移一天，两种情况都能得到“今天起连续”的排期。
+        shift = today - min(r[0] for r in rows).date()
         # 平移后已经结束的（源里带的昨天）直接丢掉，只留今天起的
         kept = [(s + shift, e + shift, ti) for s, e, ti in rows if e + shift > now]
         if not kept:
