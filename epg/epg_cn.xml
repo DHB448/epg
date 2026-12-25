@@ -23,7 +23,14 @@
 	</channel>
 <channel id="CCTV16">
 		<display-name lang="zh">CCTV16</display-name>
-	</channel>
+	    <display-name lang="zh">CCTV-16</display-name>
+    <display-name lang="zh">CCTV16奥林匹克</display-name>
+    <display-name lang="zh">CCTV16 奥林匹克</display-name>
+    <display-name lang="zh">奥林匹克频道</display-name>
+    <display-name lang="zh">CCTV16HD</display-name>
+    <display-name lang="zh">CCTV16高清</display-name>
+    <display-name lang="zh">CCTV16奥林匹克HD</display-name>
+  </channel>
 <channel id="CCTV17">
 		<display-name lang="zh">CCTV17</display-name>
 	</channel>
@@ -90040,6 +90047,12 @@
   <channel id="CCTV4中文国际欧洲">
     <display-name lang="zh">CCTV4中文国际欧洲</display-name>
     <display-name lang="zh">CCTV4EUO</display-name>
+      <display-name lang="zh">CCTV4欧洲</display-name>
+    <display-name lang="zh">CCTV-4欧洲</display-name>
+    <display-name lang="zh">CCTV-4 欧洲</display-name>
+    <display-name lang="zh">CCTV4中文国际欧洲HD</display-name>
+    <display-name lang="zh">CCTV4欧洲HD</display-name>
+    <display-name lang="zh">中文国际欧洲</display-name>
   </channel>
   <programme start="20261225000000 +0800" stop="20261225004500 +0800" channel="CCTV4中文国际欧洲">
     <title lang="zh">精彩音乐汇（海外版）-2026-329</title>
@@ -90290,6 +90303,12 @@
   <channel id="CCTV4中文国际美洲">
     <display-name lang="zh">CCTV4中文国际美洲</display-name>
     <display-name lang="zh">CCTV4AME</display-name>
+      <display-name lang="zh">CCTV4美洲</display-name>
+    <display-name lang="zh">CCTV-4美洲</display-name>
+    <display-name lang="zh">CCTV-4 美洲</display-name>
+    <display-name lang="zh">CCTV4中文国际美洲HD</display-name>
+    <display-name lang="zh">CCTV4美洲HD</display-name>
+    <display-name lang="zh">中文国际美洲</display-name>
   </channel>
   <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="CCTV4中文国际美洲">
     <title lang="zh">海峡两岸-2026-357</title>
@@ -91952,9 +91971,6 @@
     <display-name lang="zh">中国教育-2</display-name>
     <display-name lang="zh">中国教育2台</display-name>
   </channel>
-  <programme start="20261225120000 +0800" stop="20261225123500 +0800" channel="中国教育-2">
-    <title>宝藏科学课</title>
-  </programme>
   <programme start="20261225123500 +0800" stop="20261225130000 +0800" channel="中国教育-2">
     <title>我们一起做飞机</title>
   </programme>
@@ -92160,9 +92176,6 @@
     <display-name lang="zh">中国教育-4</display-name>
     <display-name lang="zh">中国教育4台</display-name>
   </channel>
-  <programme start="20261225122500 +0800" stop="20261225123000 +0800" channel="中国教育-4">
-    <title>导视</title>
-  </programme>
   <programme start="20261225123000 +0800" stop="20261225125500 +0800" channel="中国教育-4">
     <title>冠军食堂3(4)</title>
   </programme>
@@ -92460,9 +92473,6 @@
   <channel id="哈哈炫动">
     <display-name lang="zh">哈哈炫动</display-name>
   </channel>
-  <programme start="20261225121500 +0800" stop="20261225123000 +0800" channel="哈哈炫动">
-    <title>新闻同学</title>
-  </programme>
   <programme start="20261225123000 +0800" stop="20261225133000 +0800" channel="哈哈炫动">
     <title>动画片剧场</title>
   </programme>
@@ -92562,12 +92572,6 @@
   <channel id="风云足球">
     <display-name lang="zh">风云足球</display-name>
   </channel>
-  <programme start="20261225111000 +0800" stop="20261225123000 +0800" channel="风云足球">
-    <title>2026/2027德国足球甲级联赛-第6轮(柏林联-多特蒙德)(4K)</title>
-  </programme>
-  <programme start="20261225123000 +0800" stop="20261225123500 +0800" channel="风云足球">
-    <title>风云足球频道包装-2026-7</title>
-  </programme>
   <programme start="20261225123500 +0800" stop="20261225130000 +0800" channel="风云足球">
     <title>2026/2027德国足球甲级联赛-第14轮集锦(4K)</title>
   </programme>
@@ -93351,9 +93355,6 @@
   <channel id="老故事">
     <display-name lang="zh">老故事</display-name>
   </channel>
-  <programme start="20261225120000 +0800" stop="20261225122900 +0800" channel="老故事">
-    <title>天路风华(1)</title>
-  </programme>
   <programme start="20261225122900 +0800" stop="20261225130100 +0800" channel="老故事">
     <title>新西行漫记(5)</title>
   </programme>
@@ -93795,9 +93796,6 @@
   <channel id="汽摩">
     <display-name lang="zh">汽摩</display-name>
   </channel>
-  <programme start="20261225122600 +0800" stop="20261225123000 +0800" channel="汽摩">
-    <title>名车欣赏</title>
-  </programme>
   <programme start="20261225123000 +0800" stop="20261225125000 +0800" channel="汽摩">
     <title>越野路书</title>
   </programme>
@@ -95085,9 +95083,6 @@
   <channel id="环球奇观">
     <display-name lang="zh">环球奇观</display-name>
   </channel>
-  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="环球奇观">
-    <title>功夫季:经络拍打操(7)</title>
-  </programme>
   <programme start="20261225123000 +0800" stop="20261225125000 +0800" channel="环球奇观">
     <title>汽车书场</title>
   </programme>
