@@ -49,6 +49,13 @@ jobs:
           gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
           echo "付费频道自检：$(grep -c 'channel id=\"风云足球\"' epg/epg_cn.xml || true) 条节目"
 
+      # CCTV16、CCTV4 欧洲/美洲 各家写法不一（CCTV-16 / CCTV16奥林匹克 / CCTV4欧洲…），
+      # 给这几个台多挂几个 display-name，酷9 按名字匹配时更容易命中。
+      - name: Add channel aliases
+        run: |
+          python3 scripts/add-alias.py epg/epg_cn.xml || echo "::warning::别名步骤失败，不影响节目单"
+          gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
+
       # 部分播放器解析不了 5MB 全量文件，额外产出一份去掉简介、只留两天的瘦身版。
       - name: Make lite EPG
         run: |
