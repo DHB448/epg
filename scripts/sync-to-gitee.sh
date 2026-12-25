@@ -32,7 +32,7 @@ if ! git clone --depth 1 "https://${GITEE_USER}:${GITEE_TOKEN}@gitee.com/${GITEE
 fi
 
 mkdir -p "${WORK}/repo/epg"
-if ! cp epg/epg_cn.xml.gz epg/epg_51zmt.xml.gz epg/index.json "${WORK}/repo/epg/"; then
+if ! cp epg/epg_cn.xml.gz epg/epg_lite.xml epg/epg_lite.xml.gz epg/epg_51zmt.xml.gz epg/index.json "${WORK}/repo/epg/"; then
   echo "::warning::拷贝 EPG 文件失败，跳过本次同步"
   exit 0
 fi
