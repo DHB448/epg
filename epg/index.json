@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25 12:36:28 CST",
+  "updated_at": "2026-12-25 19:05:33 CST",
   "files": [
     {
       "name": "epg_cn.xml",
       "channels": 122,
-      "size_bytes": 5161275
+      "size_bytes": 5332586
     },
     {
       "name": "epg_cn.xml.gz",
       "channels": 122,
-      "size_bytes": 345900
+      "size_bytes": 356319
     },
     {
       "name": "epg_lite.xml",
       "channels": 122,
-      "size_bytes": 1223982
+      "size_bytes": 1184872
     },
     {
       "name": "epg_lite.xml.gz",
       "channels": 122,
-      "size_bytes": 100477
+      "size_bytes": 98956
     },
     {
       "name": "epg_51zmt.xml.gz",
