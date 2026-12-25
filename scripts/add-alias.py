@@ -42,12 +42,18 @@ CCTV_CN = {
 EXTRA = {
     "CCTV17": ["CCTV-17农业", "CCTV17农业"],
     "CCTV4": ["CCTV-4 中文国际"],
-    "CCTV16": ["CCTV-16", "CCTV16奥林匹克", "CCTV16 奥林匹克", "奥林匹克频道",
-               "CCTV16HD", "CCTV16高清", "CCTV16奥林匹克HD"],
-    "CCTV4中文国际欧洲": ["CCTV4欧洲", "CCTV-4欧洲", "CCTV-4 欧洲", "CCTV4EUO",
-                          "CCTV4中文国际欧洲HD", "CCTV4欧洲HD", "中文国际欧洲"],
-    "CCTV4中文国际美洲": ["CCTV4美洲", "CCTV-4美洲", "CCTV-4 美洲", "CCTV4AME",
-                          "CCTV4中文国际美洲HD", "CCTV4美洲HD", "中文国际美洲"],
+    # 直播源里 CCTV16 常写成 "CCTV-16奥林匹克"（连字符+中文），必须单独挂
+    "CCTV16": ["CCTV-16", "CCTV-16奥林匹克", "CCTV16奥林匹克", "CCTV16 奥林匹克",
+               "CCTV-16 奥林匹克", "奥林匹克频道", "CCTV16HD", "CCTV16高清",
+               "CCTV-16HD", "CCTV16奥林匹克HD"],
+    "CCTV4中文国际欧洲": ["CCTV-4中文国际欧洲", "CCTV4欧洲", "CCTV-4欧洲", "CCTV-4 欧洲",
+                          "CCTV4EUO", "CCTV4中文国际欧洲HD", "CCTV-4中文国际欧洲HD",
+                          "CCTV4欧洲HD", "中文国际欧洲"],
+    "CCTV4中文国际美洲": ["CCTV-4中文国际美洲", "CCTV4美洲", "CCTV-4美洲", "CCTV-4 美洲",
+                          "CCTV4AME", "CCTV4中文国际美洲HD", "CCTV-4中文国际美洲HD",
+                          "CCTV4美洲HD", "中文国际美洲"],
+    # 51zmt 补进来的付费台，源里带 CCTV 前缀
+    "老故事": ["CCTV老故事", "CCTV-老故事"],
 }
 
 
