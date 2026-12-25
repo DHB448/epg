@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-25 09:05:00 CST",
+  "updated_at": "2026-12-25 11:40:00 CST",
   "files": [
     {
       "name": "epg_cn.xml",
-      "channels": 98,
-      "size_bytes": 5145123,
+      "channels": 101,
+      "size_bytes": 4905221,
       "note": "含 4K 与湖北/武汉地面频道；地面台为上游单日排期"
     },
     {
       "name": "epg_cn.xml.gz",
-      "channels": 98,
-      "size_bytes": 340123,
+      "channels": 101,
+      "size_bytes": 327251,
       "note": "含 4K 与湖北/武汉地面频道；地面台为上游单日排期"
     },
     {
@@ -20,14 +20,14 @@
     },
     {
       "name": "epg_lite.xml",
-      "channels": 98,
-      "size_bytes": 703578,
+      "channels": 101,
+      "size_bytes": 1017478,
       "note": "瘦身版：去掉简介，只留今起2天；解析不了大文件时用这个"
     },
     {
       "name": "epg_lite.xml.gz",
-      "channels": 98,
-      "size_bytes": 60392,
+      "channels": 101,
+      "size_bytes": 83707,
       "note": "瘦身版压缩"
     }
   ]
