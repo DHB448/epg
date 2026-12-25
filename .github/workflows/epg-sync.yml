@@ -58,6 +58,10 @@ jobs:
 
       # 部分播放器解析不了 5MB 全量文件，额外产出一份去掉简介、只留两天的瘦身版。
       - name: Make lite EPG
+        env:
+          # 只留“现在→明天”这一段，体积压到 0.7MB 左右；酷9 拉大文件容易超时
+          LITE_DAYS: "1"
+          LITE_PAST_HOURS: "2"
         run: |
           python3 scripts/make-lite.py epg/epg_cn.xml epg/epg_lite.xml || echo "::warning::瘦身版生成失败"
           gzip -9 -c epg/epg_lite.xml > epg/epg_lite.xml.gz || true
