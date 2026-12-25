@@ -49,6 +49,8 @@ DEFAULT_MAP = [
     ("CHC家庭影院", "CHC家庭电影"),   # 上游 e.xml 自 12-25 起断供，改从老张取（那边叫"CHC家庭电影"）
     ("CCTV4中文国际欧洲", "CCTV4EUO"),   # 上游 e.xml 没有，老张叫 CCTV4EUO
     ("CCTV4中文国际美洲", "CCTV4AME"),
+    ("生活时尚", "生活时尚"),          # 上游/51zmt 全量都没有，只有 diyp 单台接口有编排
+    ("嘉佳卡通", "嘉佳卡通"),
 ]
 
 PLACEHOLDER = "暂未提供"
