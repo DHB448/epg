@@ -536,6 +536,7 @@
 <programme channel="CCTV6" start="20261227064800 +0800" stop="20261227064900 +0800"><title lang="zh">中华人民共和国国歌</title></programme>
 <programme channel="CCTV6" start="20261227064900 +0800" stop="20261227082100 +0800"><title lang="zh">公证人之金手指</title></programme>
 <programme channel="CCTV6" start="20261227082100 +0800" stop="20261227082700 +0800"><title lang="zh">光影星播客</title></programme>
+<programme channel="CCTV6" start="20261227082700 +0800" stop="20261227100000 +0800"><title lang="zh">公证人之大卫之死</title></programme>
 <channel id="CCTV7"><display-name lang="zh">CCTV7</display-name><display-name lang="zh">CCTV-7</display-name><display-name lang="zh">CCTV-7国防军事</display-name><display-name lang="zh">CCTV7国防军事</display-name></channel>
 <programme channel="CCTV7" start="20261226063300 +0800" stop="20261226070400 +0800"><title lang="zh">砺剑-2026-52</title></programme>
 <programme channel="CCTV7" start="20261226070400 +0800" stop="20261226073000 +0800"><title lang="zh">国防故事-2026-214</title></programme>
@@ -1255,7 +1256,7 @@
 <programme channel="云南卫视" start="20261227070100 +0800" stop="20261227072800 +0800"><title lang="zh">云南新闻联播</title></programme>
 <programme channel="云南卫视" start="20261227072800 +0800" stop="20261227080000 +0800"><title lang="zh">创收栏目-八段锦</title></programme>
 <programme channel="云南卫视" start="20261227080000 +0800" stop="20261227084000 +0800"><title lang="zh">少年英雄小哪吒</title></programme>
-<channel id="优漫卡通"><display-name lang="zh">优漫卡通</display-name></channel>
+<channel id="优漫卡通"><display-name lang="zh">优漫卡通</display-name><display-name lang="zh">优漫卡通卫视</display-name><display-name lang="zh">江苏优漫卡通</display-name></channel>
 <programme channel="优漫卡通" start="20261226070000 +0800" stop="20261226072000 +0800"><title lang="zh">新西游历险记</title></programme>
 <programme channel="优漫卡通" start="20261226072000 +0800" stop="20261226080000 +0800"><title lang="zh">乌龙院之活宝传奇</title></programme>
 <programme channel="优漫卡通" start="20261226080000 +0800" stop="20261226083000 +0800"><title lang="zh">奇妙萌可之奇迹公主</title></programme>
@@ -1354,7 +1355,6 @@
 <programme channel="内蒙古卫视" start="20261226231300 +0800" stop="20261226235600 +0800"><title lang="zh">生死连</title></programme>
 <programme channel="内蒙古卫视" start="20261226235600 +0800" stop="20261227000000 +0800"><title lang="zh">生死连</title></programme>
 <channel id="动漫秀场"><display-name lang="zh">动漫秀场</display-name></channel>
-<programme channel="动漫秀场" start="20261226062700 +0800" stop="20261226064000 +0800"><title lang="zh">小王子与土豆仔(11)</title></programme>
 <programme channel="动漫秀场" start="20261226064000 +0800" stop="20261226065800 +0800"><title lang="zh">小王子与土豆仔(12)</title></programme>
 <programme channel="动漫秀场" start="20261226065800 +0800" stop="20261226071100 +0800"><title lang="zh">三星堆荣耀觉醒(15)</title></programme>
 <programme channel="动漫秀场" start="20261226071100 +0800" stop="20261226072400 +0800"><title lang="zh">三星堆荣耀觉醒(16)</title></programme>
@@ -1557,7 +1557,7 @@
 <programme channel="纪实科教" start="20261227070300 +0800" stop="20261227072800 +0800"><title lang="zh">纪录时间</title></programme>
 <programme channel="纪实科教" start="20261227072800 +0800" stop="20261227080000 +0800"><title lang="zh">法治进行时</title></programme>
 <programme channel="纪实科教" start="20261227080000 +0800" stop="20261227083000 +0800"><title lang="zh">现场说法</title></programme>
-<channel id="卡酷少儿"><display-name lang="zh">卡酷少儿</display-name></channel>
+<channel id="卡酷少儿"><display-name lang="zh">卡酷少儿</display-name><display-name lang="zh">卡酷卡通</display-name><display-name lang="zh">北京卡酷少儿</display-name><display-name lang="zh">卡酷少儿卫视</display-name></channel>
 <programme channel="卡酷少儿" start="20261226064100 +0800" stop="20261226070100 +0800"><title lang="zh">奶龙搞怪大作战</title></programme>
 <programme channel="卡酷少儿" start="20261226070100 +0800" stop="20261226072200 +0800"><title lang="zh">奶龙搞怪大作战</title></programme>
 <programme channel="卡酷少儿" start="20261226072200 +0800" stop="20261226074200 +0800"><title lang="zh">奶龙搞怪大作战</title></programme>
@@ -2935,7 +2935,8 @@
 <programme channel="金色学堂" start="20261227071900 +0800" stop="20261227075300 +0800"><title lang="zh">跟我轻松学二胡第三课</title></programme>
 <programme channel="金色学堂" start="20261227075300 +0800" stop="20261227080000 +0800"><title lang="zh">课间休息、家庭花卉养护(8):多肉</title></programme>
 <programme channel="金色学堂" start="20261227080000 +0800" stop="20261227082700 +0800"><title lang="zh">艺术课堂:中老年钢琴启蒙教程18</title></programme>
-<channel id="金鹰卡通"><display-name lang="zh">金鹰卡通</display-name></channel>
+<programme channel="金色学堂" start="20261227082700 +0800" stop="20261227083200 +0800"><title lang="zh">课间休息、家庭安全小常识(3)</title></programme>
+<channel id="金鹰卡通"><display-name lang="zh">金鹰卡通</display-name><display-name lang="zh">金鹰卡通卫视</display-name><display-name lang="zh">湖南金鹰卡通</display-name></channel>
 <programme channel="金鹰卡通" start="20261226062800 +0800" stop="20261226063900 +0800"><title lang="zh">熊出没之小小世界Ⅱ(38)</title></programme>
 <programme channel="金鹰卡通" start="20261226063900 +0800" stop="20261226064900 +0800"><title lang="zh">熊出没之小小世界Ⅱ(39)</title></programme>
 <programme channel="金鹰卡通" start="20261226064900 +0800" stop="20261226070700 +0800"><title lang="zh">熊出没之小小世界Ⅱ(40)</title></programme>
@@ -3050,6 +3051,7 @@
 <programme channel="金鹰卡通" start="20261227081300 +0800" stop="20261227081800 +0800"><title lang="zh">小猪佩奇Ⅶ(41)</title></programme>
 <programme channel="金鹰卡通" start="20261227081800 +0800" stop="20261227082200 +0800"><title lang="zh">小猪佩奇Ⅶ(42)</title></programme>
 <programme channel="金鹰卡通" start="20261227082200 +0800" stop="20261227082700 +0800"><title lang="zh">小猪佩奇Ⅶ(43)</title></programme>
+<programme channel="金鹰卡通" start="20261227082700 +0800" stop="20261227083200 +0800"><title lang="zh">小猪佩奇Ⅶ(44)</title></programme>
 <channel id="金鹰纪实"><display-name lang="zh">金鹰纪实</display-name></channel>
 <programme channel="金鹰纪实" start="20261226063000 +0800" stop="20261226070500 +0800"><title lang="zh">纪实真好看</title></programme>
 <programme channel="金鹰纪实" start="20261226070500 +0800" stop="20261226075000 +0800"><title lang="zh">寰宇地理</title></programme>
@@ -4512,7 +4514,7 @@
 <programme start="20261227063000 +0800" stop="20261227072900 +0800" channel="上海五星体育"><title lang="zh">2026-27赛季NBA常规赛:尼克斯-热火</title></programme>
 <programme start="20261227072900 +0800" stop="20261227075100 +0800" channel="上海五星体育"><title lang="zh">五星足球:武磊国家队百场里程碑专访</title></programme>
 <programme start="20261227075100 +0800" stop="20261227084000 +0800" channel="上海五星体育"><title lang="zh">2025-26雪盟职业联赛莱克斯站自由式滑雪比赛集锦</title></programme>
-<channel id="广东影视"><display-name lang="zh">广东影视</display-name></channel>
+<channel id="广东影视"><display-name lang="zh">广东影视</display-name><display-name lang="zh">广东影视频道</display-name><display-name lang="zh">广东影视HD</display-name><display-name lang="zh">广东影视频道HD</display-name></channel>
 <programme start="20261226080000 +0800" stop="20261226103500 +0800" channel="广东影视"><title lang="zh">醒晨剧场二:尖刀之风雷诀(28-30)</title></programme>
 <programme start="20261226103500 +0800" stop="20261226160000 +0800" channel="广东影视"><title lang="zh">午间大强档:飞哥战队(24-28)</title></programme>
 <programme start="20261226160000 +0800" stop="20261226183000 +0800" channel="广东影视"><title lang="zh">剧无霸前战剧场:桃花依旧笑春风(14-16)</title></programme>
@@ -4718,7 +4720,7 @@
 <programme start="20261227073000 +0800" stop="20261227075500 +0800" channel="中国教育-4"><title>安全动起来3(11)</title></programme>
 <programme start="20261227075500 +0800" stop="20261227080000 +0800" channel="中国教育-4"><title>导视</title></programme>
 <programme start="20261227080000 +0800" stop="20261227090000 +0800" channel="中国教育-4"><title>青春训练营周末上午两小时赛事</title></programme>
-<channel id="哈哈炫动"><display-name lang="zh">哈哈炫动</display-name></channel>
+<channel id="哈哈炫动"><display-name lang="zh">哈哈炫动</display-name><display-name lang="zh">哈哈炫动卫视</display-name></channel>
 <programme start="20261226080000 +0800" stop="20261226120000 +0800" channel="哈哈炫动"><title>动画片剧场</title></programme>
 <programme start="20261226120000 +0800" stop="20261226121500 +0800" channel="哈哈炫动"><title>炫动酷地带</title></programme>
 <programme start="20261226121500 +0800" stop="20261226123000 +0800" channel="哈哈炫动"><title>新闻同学</title></programme>
