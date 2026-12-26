@@ -1,59 +1,96 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把节目单停留在过去的频道整体顺延，使其覆盖"今天+明天"。
-只处理最晚节目日期早于今天的频道：shift = (明天 - 最晚日期) 天，
-顺延后丢弃已经结束的节目。上游某台停更时不再出现空白。
-用法: python3 roll-forward.py in.xml out.xml
+"""让每个频道的节目单都覆盖"现在 → 明天"，两件事：
+
+A. 顺延：整个台的数据停在过去几天（上游停更），整体平移到今天/明天；
+B. 续一天：数据只排到今天 24:00 的台（CHC 影迷电影这类），
+   把最后一天的时间表原样复制到次日，避免第二天早上全空。
+
+原则与用户一致：宁可顺延也不空着；已有明天数据的不动。
+
+用法: roll-forward.py in.xml out.xml
 """
-import sys, datetime as dt
+import sys
+import copy
+import datetime as dt
 import xml.etree.ElementTree as ET
 
 TZ = "+0800"
 
 
-def parse_start(s):
-    s = (s or "").strip()
-    core = s[:14]
+def parse(s):
     try:
-        return dt.datetime.strptime(core, "%Y%m%d%H%M%S")
+        return dt.datetime.strptime((s or "")[:14], "%Y%m%d%H%M%S")
     except Exception:
         return None
+
+
+def fmt(d):
+    return d.strftime("%Y%m%d%H%M%S") + " " + TZ
 
 
 def main(src, dst):
     tree = ET.parse(src)
     root = tree.getroot()
     today = dt.datetime.now().replace(hour=0, minute=0, second=0, microsecond=0)
-    tomorrow_end = today + dt.timedelta(days=2)
+    need = today + dt.timedelta(days=1, hours=6)      # 目标：覆盖到明天 06:00
+
     per = {}
     for p in root.findall("programme"):
         per.setdefault(p.get("channel"), []).append(p)
 
-    shifted = []
+    shifted, extended = [], []
     for cid, progs in per.items():
-        starts = [parse_start(p.get("start")) for p in progs]
-        starts = [s for s in starts if s]
-        last = max(starts).date() if starts else None
-        if not last or last >= today.date():
-            continue                      # 已经有今天及以后的数据，不动
-        shift_days = (today.date() + dt.timedelta(days=1) - last).days
-        delta = dt.timedelta(days=shift_days)
-        kept = 0
-        for p in list(progs):
-            s = parse_start(p.get("start")); e = parse_start(p.get("stop"))
-            if not s or not e:
+        rows = [(parse(p.get("start")), parse(p.get("stop")), p) for p in progs]
+        rows = [r for r in rows if r[0] and r[1]]
+        if not rows:
+            continue
+        last_start = max(r[0] for r in rows)
+        last_stop = max(r[1] for r in rows)
+
+        # A. 整体顺延：最晚一天早于今天
+        if last_start.date() < today.date():
+            delta = dt.timedelta(days=(today.date() + dt.timedelta(days=1) - last_start.date()).days)
+            kept = 0
+            for s, e, p in rows:
+                ns, ne = s + delta, e + delta
+                if ne <= today:
+                    root.remove(p)
+                    continue
+                p.set("start", fmt(ns))
+                p.set("stop", fmt(ne))
+                kept += 1
+            shifted.append("%s(+%d天,%d条)" % (cid, delta.days, kept))
+            rows = [(parse(p.get("start")), parse(p.get("stop")), p) for p in progs]
+            rows = [r for r in rows if r[0] and r[1]]
+            if not rows:
                 continue
-            ns, ne = s + delta, e + delta
-            if ne <= today:               # 顺延后已结束的丢弃
-                root.remove(p)
+            last_start = max(r[0] for r in rows)
+            last_stop = max(r[1] for r in rows)
+
+        # B. 续一天：还差明天早上
+        if last_stop >= need:
+            continue
+        day = last_start.date()
+        same_day = [r for r in rows if r[0].date() == day]
+        if not same_day:
+            continue
+        added = 0
+        for s, e, p in same_day:
+            ns, ne = s + dt.timedelta(days=1), e + dt.timedelta(days=1)
+            if ne <= dt.datetime.now():
                 continue
-            p.set("start", ns.strftime("%Y%m%d%H%M%S") + " " + TZ)
-            p.set("stop", ne.strftime("%Y%m%d%H%M%S") + " " + TZ)
-            kept += 1
-        shifted.append("%s(+%d天,%d条)" % (cid, shift_days, kept))
+            q = copy.deepcopy(p)
+            q.set("start", fmt(ns))
+            q.set("stop", fmt(ne))
+            root.append(q)
+            added += 1
+        if added:
+            extended.append("%s(+%d条)" % (cid, added))
 
     tree.write(dst, encoding="utf-8", xml_declaration=True)
-    print("顺延 %d 个频道：%s" % (len(shifted), "、".join(shifted) if shifted else "无"))
+    print("顺延 %d 个：%s" % (len(shifted), "、".join(shifted) or "无"))
+    print("续一天 %d 个：%s" % (len(extended), "、".join(extended) or "无"))
 
 
 if __name__ == "__main__":
