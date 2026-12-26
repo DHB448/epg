@@ -57,6 +57,14 @@ jobs:
           gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
           echo "付费频道自检：$(grep -c 'channel id=\"风云足球\"' epg/epg_cn.xml || true) 条节目"
 
+      # 百视通增值台（超级体育/黑莓电影/潮妈辣婆…）上游与 51zmt 都没有，
+      # epg.catvod.com 的公开节目单里有其中 19 个，且是真实排期（该站无 UA 会 403）。
+      - name: Fill BesTV channels from catvod
+        run: |
+          python3 scripts/fill-catvod.py epg/epg_cn.xml || echo "::warning::百视通台补全失败，保留现状"
+          gzip -9 -c epg/epg_cn.xml > epg/epg_cn.xml.gz
+          echo "百视通台自检：$(grep -c 'channel id=\"超级体育\"' epg/epg_cn.xml || true) 条节目"
+
       # CCTV16、CCTV4 欧洲/美洲 各家写法不一（CCTV-16 / CCTV16奥林匹克 / CCTV4欧洲…），
       # 给这几个台多挂几个 display-name，酷9 按名字匹配时更容易命中。
       - name: Add channel aliases
@@ -69,7 +77,7 @@ jobs:
         env:
           # 只留“现在→明天”这一段，体积压到 0.7MB 左右；酷9 拉大文件容易超时
           LITE_DAYS: "1"
-          LITE_PAST_HOURS: "2"
+          LITE_PAST_HOURS: "1"
         run: |
           python3 scripts/make-lite.py epg/epg_cn.xml epg/epg_lite.xml || echo "::warning::瘦身版生成失败"
           gzip -9 -c epg/epg_lite.xml > epg/epg_lite.xml.gz || true
