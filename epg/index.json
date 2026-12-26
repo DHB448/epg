@@ -1,26 +1,8 @@
 {
-  "updated_at": "2026-12-26 08:27:12 CST",
-  "note": "酷9 用 epg_lite.xml（约0.78MB，现在→明天）",
+  "updated_at": "2026-12-26 08:57:03 CST",
   "files": [
-    {
-      "name": "epg_cn.xml",
-      "channels": 132,
-      "size_bytes": 5585496
-    },
-    {
-      "name": "epg_cn.xml.gz",
-      "channels": 132,
-      "size_bytes": 375185
-    },
-    {
-      "name": "epg_lite.xml",
-      "channels": 132,
-      "size_bytes": 797805
-    },
-    {
-      "name": "epg_lite.xml.gz",
-      "channels": 132,
-      "size_bytes": 73777
-    }
+    { "name": "epg_cn.xml", "channels": 82, "size_bytes": 4537274 },
+    { "name": "epg_cn.xml.gz", "channels": 82, "size_bytes": 313351 },
+    { "name": "epg_51zmt.xml.gz", "channels": 101, "size_bytes": 102308 }
   ]
 }
