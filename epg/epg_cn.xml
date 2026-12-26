@@ -167,7 +167,9 @@
 	</channel>
 <channel id="优漫卡通">
 		<display-name lang="zh">优漫卡通</display-name>
-	</channel>
+	    <display-name lang="zh">优漫卡通卫视</display-name>
+    <display-name lang="zh">江苏优漫卡通</display-name>
+  </channel>
 <channel id="兵团卫视">
 		<display-name lang="zh">兵团卫视</display-name>
 	</channel>
@@ -186,7 +188,10 @@
 	</channel>
 <channel id="卡酷少儿">
 		<display-name lang="zh">卡酷少儿</display-name>
-	</channel>
+	    <display-name lang="zh">卡酷卡通</display-name>
+    <display-name lang="zh">北京卡酷少儿</display-name>
+    <display-name lang="zh">卡酷少儿卫视</display-name>
+  </channel>
 <channel id="厦门卫视">
 		<display-name lang="zh">厦门卫视</display-name>
 	</channel>
@@ -299,7 +304,9 @@
 	</channel>
 <channel id="金鹰卡通">
 		<display-name lang="zh">金鹰卡通</display-name>
-	</channel>
+	    <display-name lang="zh">金鹰卡通卫视</display-name>
+    <display-name lang="zh">湖南金鹰卡通</display-name>
+  </channel>
 <channel id="金鹰纪实">
 		<display-name lang="zh">金鹰纪实</display-name>
 	</channel>
@@ -98492,6 +98499,9 @@
   </programme>
   <channel id="广东影视">
     <display-name lang="zh">广东影视</display-name>
+      <display-name lang="zh">广东影视频道</display-name>
+    <display-name lang="zh">广东影视HD</display-name>
+    <display-name lang="zh">广东影视频道HD</display-name>
   </channel>
   <programme start="20261226002000 +0800" stop="20261226011000 +0800" channel="广东影视">
     <title lang="zh">午夜剧场</title>
@@ -99443,6 +99453,7 @@
   </programme>
   <channel id="哈哈炫动">
     <display-name lang="zh">哈哈炫动</display-name>
+      <display-name lang="zh">哈哈炫动卫视</display-name>
   </channel>
   <programme start="20261226080000 +0800" stop="20261226120000 +0800" channel="哈哈炫动">
     <title>动画片剧场</title>
