@@ -59,6 +59,7 @@ DEFAULT_MAP = [
     ("CCTV发现之旅", "发现之旅"),      # 老张库里叫"发现之旅"
     ("CCTV中学生", "中学生"),          # 老张库里叫"中学生"
     ("上海五星体育", "五星体育频道"),   # 老张库里叫"五星体育频道"
+    ("广东影视", "广东影视"),          # 广东影视频道，老张库里叫"广东影视"
 ]
 
 PLACEHOLDER = "暂未提供"
@@ -82,6 +83,10 @@ def load_map():
 
 def clean_title(t):
     t = re.sub(r"\s*--.*$", "", t or "").strip()
+    t = re.sub(r"<[^>]*>", "", t).strip()          # 去掉 <br /> 之类的 HTML 残留
+    t = t.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+    t = re.sub(r"<[^>]*>", "", t).strip()
+    t = re.sub(r"\s{2,}", " ", t)
     return t or "节目"
 
 
