@@ -79,8 +79,9 @@ def main(dst_xml, src_xml=None):
             cover[c.group(1)] = max(cover.get(c.group(1), ""), e.group(1))
 
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).replace(tzinfo=None)
-    nowkey = now.strftime("%Y%m%d%H%M%S")
     today = now.date()
+    # 覆盖到“明天 06:00”之后才算够用；只到今天 24:00 的台（上游常见）视为不够
+    nowkey = (now + dt.timedelta(hours=24)).strftime("%Y%m%d050000")
 
     src_id = {}
     for m in re.finditer(r'<channel id="([^"]+)">(.*?)</channel>', source, re.S):
