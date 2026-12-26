@@ -94,6 +94,15 @@ jobs:
             git push
           fi
 
+      # jsDelivr（国内镜像 jsd.onmicrosoft.cn / cdn.jsdmirror.com）会缓存分支内容，
+      # 推完立刻清一次，酷9 那边最多几分钟就能拿到新节目单。
+      - name: Purge jsDelivr cache
+        run: |
+          for p in epg_lite.xml epg_lite.xml.gz; do
+            curl -fsS --max-time 30 "https://purge.jsdelivr.net/gh/DHB448/epg@main/epg/$p" > /dev/null \
+              && echo "purged $p" || echo "::warning::purge $p 失败（不影响 GitHub/Gitee 地址）"
+          done
+
       - name: Mirror to Gitee (optional, non-blocking)
         env:
           GITEE_USER: the-cold-wind-howls
